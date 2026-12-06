@@ -1,0 +1,3689 @@
+{
+  "servings": 2,
+  "starters": {
+    "lemon": {
+      "ingredients": {
+        "Chickpeas canned drained": 400,
+        "Zucchini": 300,
+        "Garlic": 16,
+        "Lemon": 50,
+        "Parsley fresh": 15,
+        "Cooking oil": 18
+      },
+      "instructions": "Drain and rinse the chickpeas, then pat them dry. Dice the zucchini and brown it in the oil over medium-high heat for 6–8 minutes. Stir in the chickpeas and chopped garlic and cook until the chickpeas are hot and lightly browned. Finish with the lemon zest, juice and chopped parsley."
+    },
+    "paprika": {
+      "ingredients": {
+        "White beans canned drained": 400,
+        "Red bell pepper": 280,
+        "Smoked paprika": 4,
+        "Whole wheat bread": 140,
+        "Onion": 120,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C. Slice the peppers and onion and toss with rinsed, drained beans, oil and paprika. Spread out on a sheet pan. Roast for 20–25 minutes, stirring once, until the peppers soften and the beans brown at the edges. Toast the bread and serve alongside."
+    },
+    "lentils": {
+      "ingredients": {
+        "Lentils cooked": 450,
+        "Tomatoes fresh": 230,
+        "Cucumber": 190,
+        "Parsley fresh": 35,
+        "Lemon": 55,
+        "Cooking oil": 18
+      },
+      "instructions": "Drain the cooked lentils well. Dice the tomato and cucumber and finely chop the parsley. Whisk the lemon juice and oil in a bowl, then toss with the lentils and vegetables. Serve cold or at room temperature."
+    },
+    "smoky": {
+      "ingredients": {
+        "Chicken meat raw edible": 300,
+        "Smoked paprika": 4,
+        "Whole wheat tortilla": 150,
+        "Cabbage": 220,
+        "Lime": 55,
+        "Plain yogurt": 170,
+        "Cooking oil": 13
+      },
+      "instructions": "Slice the chicken, toss with the paprika and sear in the oil until the pieces reach 74°C. Shred the cabbage and stir lime juice and zest into the yogurt. Warm the tortillas and fill with the chicken, cabbage and lime yogurt."
+    }
+  },
+  "dinners": [
+    {
+      "id": "pantry-lemon-chicken-green-bean-rice",
+      "name": "Lemon Chicken and Green Bean Rice Bowls",
+      "minutes": 35,
+      "tags": [
+        "poultry",
+        "bright"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 300,
+        "Rice dry": 120,
+        "Green beans": 300,
+        "Garlic": 16,
+        "Lemon": 50,
+        "Cooking oil": 15
+      },
+      "instructions": "Cook the rice according to the package. Sear bite-size pieces of chicken in most of the oil until they reach 74°C, then transfer to a plate. Add the remaining oil and green beans to the skillet and cook until crisp-tender. Stir in the sliced garlic for a minute, return the chicken, and finish with the lemon zest and juice. Spoon over rice."
+    },
+    {
+      "id": "pantry-broccoli-black-bean-potatoes",
+      "name": "Loaded Broccoli and Black Bean Potatoes",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Potatoes": 480,
+        "Black beans canned": 280,
+        "Broccoli": 250,
+        "Skyr plain 0%": 140,
+        "Marble cheddar": 50,
+        "Salsa": 70,
+        "Cooking oil": 8
+      },
+      "instructions": "Pierce the potatoes and bake at 220°C until tender, about 40–50 minutes. Toss the broccoli with oil and add it to the oven for the final 15 minutes. Drain and rinse the beans and warm them with the salsa. Split the potatoes and fill with beans, broccoli and grated cheddar. Top with skyr."
+    },
+    {
+      "id": "pantry-creamy-carrot-lentil-soup",
+      "name": "Creamy Carrot and Lentil Soup with Toast",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "one pot"
+      ],
+      "ingredients": {
+        "Lentils cooked": 460,
+        "Carrots": 300,
+        "Onion": 100,
+        "Milk 2% fortified": 230,
+        "Whole wheat bread": 120,
+        "Cooking oil": 12,
+        "Garlic": 15
+      },
+      "instructions": "Dice the onion and carrots and cook in the oil for 6 minutes. Add chopped garlic, cooked lentils and 350 mL water. Simmer until the carrots are tender, about 15 minutes. Blend half the soup and stir it back in with the milk. Warm gently and serve with toast."
+    },
+    {
+      "id": "pantry-broccoli-cheddar-bean-pasta",
+      "name": "Broccoli Cheddar and White Bean Pasta",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "pasta"
+      ],
+      "ingredients": {
+        "White beans canned drained": 280,
+        "Broccoli": 250,
+        "Pasta dry": 135,
+        "Milk 2% fortified": 240,
+        "Marble cheddar": 80,
+        "Garlic": 10
+      },
+      "instructions": "Boil the pasta and add the broccoli for the last 3 minutes. Reserve a mug of cooking water and drain. Blend half the rinsed beans with the milk. Simmer the milk mixture gently with crushed garlic and the remaining beans for 3 minutes. Remove from the heat, stir in the grated cheddar, then fold in the broccoli and pasta. Loosen with a splash of the cooking water as needed."
+    },
+    {
+      "id": "pantry-ginger-peanut-tofu-wraps",
+      "name": "Ginger Peanut Tofu Wraps",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "ginger"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 320,
+        "Whole wheat tortilla": 160,
+        "Cabbage": 220,
+        "Carrots": 110,
+        "Peanut butter": 38,
+        "Lime": 40,
+        "Ginger": 12,
+        "Soy sauce": 10,
+        "Cooking oil": 10
+      },
+      "instructions": "Pat the tofu dry, slice into strips and sear in the oil until browned. Whisk the peanut butter, lime juice, grated ginger and soy sauce with a splash of warm water. Shred the cabbage and carrots. Warm the tortillas and fill with the tofu, vegetables and peanut dressing."
+    },
+    {
+      "id": "pantry-crispy-chickpea-cabbage-bowls",
+      "name": "Crispy Chickpea and Cabbage Bowls",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "bright"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 340,
+        "Cabbage": 230,
+        "Carrots": 150,
+        "Rice dry": 90,
+        "Plain yogurt": 165,
+        "Lemon": 45,
+        "Cooking oil": 12,
+        "Garlic": 12
+      },
+      "instructions": "Heat the oven to 220°C. Drain, rinse and dry the chickpeas, toss with the oil and roast for 20–25 minutes, shaking the pan halfway. Cook the rice and shred the cabbage and carrots. Stir chopped garlic and lemon juice into the yogurt and spoon it over bowls of rice, vegetables and crisp chickpeas."
+    },
+    {
+      "id": "pantry-salsa-chicken-sweet-potatoes",
+      "name": "Salsa Chicken and Sweet Potato Skillet",
+      "minutes": 35,
+      "tags": [
+        "poultry",
+        "one pan"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 300,
+        "Sweet potato": 420,
+        "Onion": 120,
+        "Red bell pepper": 130,
+        "Salsa": 95,
+        "Cooking oil": 10
+      },
+      "instructions": "Dice the sweet potatoes and cook them in half the oil in a covered skillet with a splash of water until almost tender, about 10 minutes. Uncover and brown the potatoes, then set them aside. In the remaining oil sear small chicken pieces with sliced onion and pepper. Cook the chicken to 74°C, then stir in the potatoes and salsa and heat through."
+    },
+    {
+      "id": "pantry-spinach-mushroom-pasta-bake",
+      "name": "Spinach and Mushroom Pasta Bake",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "pasta"
+      ],
+      "ingredients": {
+        "Pasta dry": 130,
+        "Mushrooms fresh": 250,
+        "Spinach": 220,
+        "Cottage cheese low fat": 330,
+        "Crushed canned tomatoes": 330,
+        "Marble cheddar": 50,
+        "Garlic": 12,
+        "Cooking oil": 10
+      },
+      "instructions": "Heat the oven to 200°C. Boil the pasta until just shy of tender. Sear sliced mushrooms in oil, stir in chopped garlic and spinach, then add the tomatoes and simmer until the sauce thickens slightly. Fold in the pasta and cottage cheese, spread in a small baking dish, top with grated cheddar and bake until bubbling, about 12–15 minutes."
+    },
+    {
+      "id": "pantry-lentil-pepper-sloppy-joes",
+      "name": "Red Pepper and Lentil Sloppy Joes",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Lentils cooked": 430,
+        "Crushed canned tomatoes": 350,
+        "Red bell pepper": 170,
+        "Onion": 100,
+        "Whole wheat bread": 140,
+        "Garlic": 12,
+        "Cooking oil": 16,
+        "Marble cheddar": 45
+      },
+      "instructions": "Dice the pepper and onion and cook in oil until soft. Add minced garlic, tomatoes and cooked lentils and simmer uncovered until thick enough to spoon onto toast, about 12–15 minutes. Pile onto toasted bread and top with grated cheddar."
+    },
+    {
+      "id": "pantry-peanut-ginger-chicken-noodles",
+      "name": "Peanut Ginger Chicken Noodles",
+      "minutes": 30,
+      "tags": [
+        "poultry",
+        "ginger"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 290,
+        "Pasta dry": 130,
+        "Carrots": 230,
+        "Cabbage": 190,
+        "Peanut butter": 40,
+        "Ginger": 15,
+        "Soy sauce": 12,
+        "Cooking oil": 12
+      },
+      "instructions": "Cook spaghetti or another long pasta and reserve a mug of its water. Sear thin chicken strips in oil until they reach 74°C. Add matchstick carrots and shredded cabbage and toss until just tender. Whisk grated ginger, peanut butter and soy sauce with enough pasta water to make a pourable sauce. Toss with the cooked noodles, chicken and vegetables."
+    },
+    {
+      "id": "pantry-pea-carrot-egg-fried-rice",
+      "name": "Pea, Carrot and Egg Fried Rice",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Rice dry": 140,
+        "Eggs": 220,
+        "Liquid egg whites": 160,
+        "Frozen peas": 160,
+        "Carrots": 175,
+        "Green onions": 70,
+        "Soy sauce": 12,
+        "Cooking oil": 14
+      },
+      "instructions": "Cook the rice, then spread it on a clean tray to release steam while preparing the vegetables. Scramble the eggs and egg whites in half the oil until set and the mixture reaches 74°C, then set aside. Fry diced carrots, peas and sliced green onions in the remaining oil. Add the rice and soy sauce and stir-fry until steaming. Fold in the eggs."
+    },
+    {
+      "id": "pantry-coconut-chickpea-sweet-potato-stew",
+      "name": "Coconut Chickpea and Sweet Potato Stew",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "one pot"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 360,
+        "Sweet potato": 340,
+        "Coconut milk canned": 100,
+        "Crushed canned tomatoes": 250,
+        "Spinach": 140,
+        "Onion": 120,
+        "Garlic": 15,
+        "Ginger": 16,
+        "Cooking oil": 12
+      },
+      "instructions": "Soften diced onion in oil, add minced garlic and grated ginger and stir for one minute. Add cubed sweet potato, rinsed chickpeas, tomatoes, coconut milk and a splash of water. Cover and simmer until the potatoes are soft, about 18–22 minutes. Fold in the spinach and cook until wilted."
+    },
+    {
+      "id": "pantry-lemon-eggplant-white-bean-toast",
+      "name": "Lemony Eggplant and White Bean Toasts",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "bright"
+      ],
+      "ingredients": {
+        "Eggplant": 400,
+        "White beans canned drained": 320,
+        "Whole wheat bread": 160,
+        "Cottage cheese low fat": 150,
+        "Lemon": 45,
+        "Cooking oil": 18,
+        "Garlic": 14
+      },
+      "instructions": "Heat the oven to 220°C. Cube the eggplant, toss with oil and roast until brown and tender, about 22–25 minutes. Warm the rinsed beans in a skillet with a splash of water and chopped garlic, then lightly mash them with lemon juice. Spread cottage cheese and the warm beans on toast and top with the roasted eggplant."
+    },
+    {
+      "id": "pantry-lemon-tofu-potato-tray",
+      "name": "Lemon Tofu, Broccoli and Potato Tray",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 400,
+        "Broccoli": 350,
+        "Potatoes": 400,
+        "Skyr plain 0%": 135,
+        "Cooking oil": 16,
+        "Lemon": 45,
+        "Garlic": 10
+      },
+      "instructions": "Heat the oven to 220°C. Toss small potato cubes with half the oil and start roasting for 15 minutes. Pat the tofu dry and tear it into chunks. Toss the tofu and broccoli with the remaining oil, add to the pan and roast for 18–22 minutes more. Stir lemon zest, juice and grated garlic into the skyr and serve as a sauce."
+    },
+    {
+      "id": "pantry-creamy-chicken-broccoli-rice",
+      "name": "Creamy Chicken, Broccoli and Rice Skillet",
+      "minutes": 30,
+      "tags": [
+        "poultry",
+        "one pan"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 300,
+        "Rice dry": 120,
+        "Broccoli": 260,
+        "Milk 2% fortified": 200,
+        "Marble cheddar": 65,
+        "Onion": 90,
+        "Garlic": 10,
+        "Cooking oil": 12
+      },
+      "instructions": "Cook the rice and steam the broccoli until just tender. Dice the chicken and onion. Sear them in oil until the chicken reaches 74°C, then stir in chopped garlic. Add the milk and simmer gently for 2–3 minutes. Stir in the rice and broccoli, remove from the heat and fold in the grated cheddar."
+    },
+    {
+      "id": "pantry-white-bean-carrot-stew",
+      "name": "White Bean and Carrot Stew with Garlic Toast",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "one pot"
+      ],
+      "ingredients": {
+        "White beans canned drained": 440,
+        "Carrots": 260,
+        "Crushed canned tomatoes": 320,
+        "Spinach": 130,
+        "Onion": 120,
+        "Whole wheat bread": 140,
+        "Garlic": 18,
+        "Cooking oil": 16
+      },
+      "instructions": "Finely chop the onion and carrots and soften them in most of the oil. Add half the minced garlic, crushed tomatoes and 200 mL water. Simmer until the carrots are tender, then stir in rinsed white beans and spinach and simmer for 5 minutes. Toast the bread, brush with the reserved oil and garlic and serve with the stew."
+    },
+    {
+      "id": "pantry-black-bean-cheddar-quesadillas",
+      "name": "Black Bean and Cheddar Quesadillas with Lime Slaw",
+      "minutes": 25,
+      "tags": [
+        "vegetarian",
+        "quick"
+      ],
+      "ingredients": {
+        "Black beans canned": 340,
+        "Marble cheddar": 80,
+        "Whole wheat tortilla": 160,
+        "Red bell pepper": 130,
+        "Cabbage": 200,
+        "Carrots": 100,
+        "Lime": 45,
+        "Skyr plain 0%": 100,
+        "Cooking oil": 8
+      },
+      "instructions": "Drain and rinse the beans, then mash half. Dice the pepper and grate the cheddar. Fill the tortillas with beans, pepper and cheddar and fold them in half. Cook in a lightly oiled skillet until golden on both sides and melted inside. Toss shredded cabbage and carrots with the lime juice and skyr and serve beside the quesadillas."
+    },
+    {
+      "id": "pantry-crispy-tofu-pea-tomato-rice",
+      "name": "Crispy Tofu and Pea Tomato Rice",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 420,
+        "Rice dry": 130,
+        "Frozen peas": 180,
+        "Crushed canned tomatoes": 260,
+        "Onion": 100,
+        "Garlic": 12,
+        "Ginger": 12,
+        "Cooking oil": 16
+      },
+      "instructions": "Cook the rice. Pat the tofu dry, dice and sear it in most of the oil until browned on several sides. Set aside. Soften the diced onion in the remaining oil and stir in minced garlic and ginger. Add the tomatoes and peas and simmer until thick. Fold in the cooked rice and top with the crispy tofu."
+    },
+    {
+      "id": "pantry-egg-spinach-potato-bake",
+      "name": "Egg and Spinach Potato Bake",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Potatoes": 450,
+        "Eggs": 240,
+        "Liquid egg whites": 150,
+        "Spinach": 180,
+        "Cottage cheese low fat": 180,
+        "Marble cheddar": 45,
+        "Onion": 100,
+        "Cooking oil": 10
+      },
+      "instructions": "Heat the oven to 200°C. Slice the potatoes thinly and parboil them until nearly tender. Soften chopped onion in the oil and wilt the spinach. Whisk the eggs, whites and cottage cheese together. Layer the vegetables in a shallow baking dish, pour in the egg mixture and top with cheddar. Bake until the centre reaches 74°C, about 20–25 minutes."
+    },
+    {
+      "id": "pantry-lemon-chickpea-pea-pasta",
+      "name": "Lemon Chickpea Pasta with Peas",
+      "minutes": 25,
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "bright"
+      ],
+      "ingredients": {
+        "Pasta dry": 130,
+        "Chickpeas canned drained": 320,
+        "Frozen peas": 175,
+        "Spinach": 100,
+        "Plain yogurt": 160,
+        "Lemon": 50,
+        "Garlic": 12,
+        "Cooking oil": 10
+      },
+      "instructions": "Boil the pasta and add the peas for the final 3 minutes. Reserve a cup of pasta water and drain. Soften minced garlic in oil, then add rinsed chickpeas and spinach. Toss in the pasta and peas, take the pan off the heat and stir in yogurt, lemon zest and juice. Loosen with a spoonful of the pasta water."
+    },
+    {
+      "id": "pantry-ginger-chicken-cabbage-soup",
+      "name": "Ginger Chicken and Cabbage Soup",
+      "minutes": 35,
+      "tags": [
+        "poultry",
+        "ginger",
+        "one pot"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 340,
+        "Cabbage": 300,
+        "Carrots": 200,
+        "Rice dry": 110,
+        "Ginger": 24,
+        "Garlic": 14,
+        "Green onions": 45,
+        "Cooking oil": 10
+      },
+      "instructions": "Cook the rice. Briefly sauté sliced ginger, garlic and green onion whites in oil in a soup pot. Add 750 mL water, sliced carrots and the chicken pieces. Simmer until the chicken reaches 74°C. Remove and shred the chicken, add the sliced cabbage and simmer until tender. Return the chicken and serve over rice with chopped green onion tops."
+    },
+    {
+      "id": "pantry-broccoli-lentil-cottage-pie",
+      "name": "Broccoli and Lentil Cottage Pie",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Lentils cooked": 460,
+        "Broccoli": 260,
+        "Sweet potato": 450,
+        "Carrots": 130,
+        "Onion": 100,
+        "Crushed canned tomatoes": 220,
+        "Milk 2% fortified": 100,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 210°C. Boil peeled sweet potato cubes until tender and mash with the milk. Soften diced carrots and onion in oil, then add chopped broccoli, tomatoes and cooked lentils. Simmer until thickened. Transfer the filling to a baking dish, spoon the mash over it and bake until bubbling at the edges, about 15 minutes."
+    },
+    {
+      "id": "pantry-peanut-sweet-potato-black-bean-bowls",
+      "name": "Peanut Sweet Potato and Black Bean Bowls",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "ginger"
+      ],
+      "ingredients": {
+        "Sweet potato": 460,
+        "Black beans canned": 340,
+        "Cabbage": 220,
+        "Peanut butter": 42,
+        "Lime": 50,
+        "Ginger": 14,
+        "Cooking oil": 14,
+        "Skyr plain 0%": 120
+      },
+      "instructions": "Heat the oven to 220°C. Toss diced sweet potatoes with oil and roast until browned and tender, about 25 minutes. Warm rinsed black beans and finely shred the cabbage. Whisk peanut butter, lime juice and grated ginger with a little warm water. Divide the beans, potatoes and cabbage between bowls and top with the sauce and skyr."
+    },
+    {
+      "id": "pantry-cheddar-pea-carrot-fritters",
+      "name": "Cheddar, Pea and Carrot Fritters",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "one pan"
+      ],
+      "ingredients": {
+        "Frozen peas": 240,
+        "Carrots": 200,
+        "Eggs": 200,
+        "Rolled oats": 80,
+        "Marble cheddar": 60,
+        "Plain yogurt": 160,
+        "Cooking oil": 14
+      },
+      "instructions": "Thaw the peas. Mash half and combine with the remaining peas, grated carrot, eggs, oats and cheddar. Let the batter stand for 5 minutes. Shape into small patties and fry in batches over medium heat until browned and the centres reach 74°C. Serve with plain yogurt."
+    },
+    {
+      "id": "pantry-turkey-oat-meatball-spaghetti",
+      "name": "Turkey Oat Meatballs with Whole Wheat Spaghetti",
+      "minutes": 40,
+      "tags": [
+        "poultry",
+        "pasta",
+        "oven baked"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Whole wheat spaghetti (dry)": 140,
+        "Rolled oats": 28,
+        "Eggs": 50,
+        "Crushed canned tomatoes": 360,
+        "Onion": 100,
+        "Jarred minced garlic": 10,
+        "Dried oregano": 2,
+        "Cooking oil": 12
+      },
+      "instructions": "Heat the oven to 220°C. Mix the turkey, oats, beaten egg and half the garlic. Form eight small meatballs, brush the tray with half the oil and bake 14–18 minutes, until the centres reach 74°C. While they bake, cook and drain the spaghetti. Soften the diced onion in the remaining oil, stir in the rest of the garlic, tomatoes and oregano, then simmer 12 minutes. Toss the spaghetti with the sauce and split the pasta and meatballs between two plates."
+    },
+    {
+      "id": "pantry-cod-white-bean-tomato-bake",
+      "name": "Baked Cod with Tomato, White Beans and Spinach",
+      "minutes": 35,
+      "tags": [
+        "seafood",
+        "oven baked",
+        "bright"
+      ],
+      "ingredients": {
+        "Atlantic cod fillets (raw)": 220,
+        "White beans canned drained": 300,
+        "Crushed canned tomatoes": 360,
+        "Spinach": 120,
+        "Onion": 100,
+        "Jarred minced garlic": 10,
+        "Lemon": 28,
+        "Dried oregano": 2,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 200°C. Dice the onion and soften it in the oil in an ovenproof skillet. Add the garlic, tomatoes and oregano and simmer 8 minutes. Stir in the drained white beans and spinach until the spinach wilts. Set the cod on top and bake 10–15 minutes, until the thickest part reaches 70°C. Squeeze the lemon over the cod and divide the fillets and bean mixture between two bowls."
+    },
+    {
+      "id": "pantry-cumin-black-bean-sweet-potato-chili",
+      "name": "Black Bean and Sweet Potato Chili",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "one pot",
+        "smoky"
+      ],
+      "ingredients": {
+        "Black beans canned": 300,
+        "Sweet potato": 340,
+        "Crushed canned tomatoes": 370,
+        "Red bell pepper": 140,
+        "Onion": 100,
+        "Plain yogurt": 90,
+        "Jarred minced garlic": 10,
+        "Ground cumin": 4,
+        "Smoked paprika": 4,
+        "Cooking oil": 14
+      },
+      "instructions": "Dice the sweet potato, pepper and onion. Soften the onion and pepper in oil for 5 minutes. Add the garlic, cumin and paprika and stir for 30 seconds. Add the sweet potato, tomatoes and about 120 mL water. Simmer covered for about 15 minutes, until the potato is tender. Stir in the beans and simmer uncovered until thick and bubbling, about 8 minutes. Ladle into two bowls and spoon yogurt over each."
+    },
+    {
+      "id": "pantry-cheddar-mushroom-omelette-wedges",
+      "name": "Mushroom and Spinach Omelette with Potato Wedges",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 250,
+        "Mushrooms fresh": 220,
+        "Spinach": 100,
+        "Marble cheddar": 60,
+        "Potatoes": 400,
+        "Cooking oil": 16,
+        "Smoked paprika": 3
+      },
+      "instructions": "Heat the oven to 220°C. Cut the potatoes into wedges, toss with half the oil and the paprika, and roast 25–30 minutes, turning once. Slice the mushrooms and sauté in the remaining oil until browned. Add the spinach to wilt, then transfer the filling to a plate. Beat the eggs and cook a half at a time in the same nonstick skillet. Add half the mushroom mixture and cheddar to each omelette, fold, and cook until set in the thickest part and at 74°C. Serve each with half the wedges."
+    },
+    {
+      "id": "pantry-soy-beef-pepper-cabbage-rice",
+      "name": "Soy-Glazed Beef, Pepper and Cabbage Rice Bowls",
+      "minutes": 50,
+      "tags": [
+        "beef",
+        "stir fry",
+        "quick"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 210,
+        "Brown rice (dry)": 135,
+        "Red bell pepper": 180,
+        "Cabbage": 230,
+        "Jarred minced garlic": 10,
+        "Green onions": 35,
+        "Ginger": 12,
+        "Soy sauce": 20,
+        "Cooking oil": 12
+      },
+      "instructions": "Cook the brown rice according to the package. Thinly slice the cabbage and pepper and grate the ginger. Heat the oil in a wide skillet. Break up the beef and cook it to 71°C. Add the vegetables and stir-fry 4–5 minutes, until crisp-tender. Stir in the ginger, garlic, soy sauce and 30 mL water. Heat until the beef and vegetables are lightly glazed. Spoon over two bowls of rice and scatter sliced green onions on top."
+    },
+    {
+      "id": "pantry-paprika-pork-carrot-rice",
+      "name": "Paprika Pork Tenderloin with Carrots and Rice",
+      "minutes": 50,
+      "tags": [
+        "pork",
+        "skillet",
+        "smoky"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 240,
+        "Brown rice (dry)": 125,
+        "Carrots": 300,
+        "Onion": 120,
+        "Plain yogurt": 110,
+        "Jarred minced garlic": 10,
+        "Smoked paprika": 5,
+        "Cooking oil": 14
+      },
+      "instructions": "Cook the rice according to the package. Cut the pork into medallions and the onion and carrots into thin slices. Sear the pork in half the oil and transfer to a plate. Sauté the vegetables in the remaining oil, then add the garlic, paprika and about 100 mL water. Cover until the carrots soften. Return the pork and its juices and simmer until the meat reaches 71°C. Remove from the heat, stir a spoonful of pan liquid into the yogurt, then fold it into the skillet. Divide over the rice."
+    },
+    {
+      "id": "pantry-lime-tofu-pepper-tacos",
+      "name": "Roasted Tofu and Pepper Tacos with Lime Yogurt",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "tacos",
+        "bright"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 360,
+        "Whole wheat tortilla": 160,
+        "Red bell pepper": 180,
+        "Cabbage": 150,
+        "Plain yogurt": 110,
+        "Lime": 30,
+        "Ground cumin": 3,
+        "Smoked paprika": 3,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Pat the tofu dry and cut it into cubes. Slice the pepper. Toss both with oil, cumin and paprika and roast for 22–25 minutes, turning once. Shred the cabbage. Whisk the lime juice with the yogurt, toss half with the cabbage and reserve the rest. Warm the tortillas, fill them with the roast tofu, pepper and slaw, then drizzle with the reserved lime yogurt. Divide the tacos equally."
+    },
+    {
+      "id": "pantry-lentil-mushroom-oat-loaf",
+      "name": "Mushroom and Lentil Oat Loaf with Green Beans",
+      "minutes": 65,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Lentils cooked": 340,
+        "Mushrooms fresh": 220,
+        "Rolled oats": 85,
+        "Eggs": 100,
+        "Onion": 110,
+        "Green beans": 280,
+        "Jarred minced garlic": 10,
+        "Dried oregano": 2,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 190°C and line a small loaf pan. Finely chop the mushrooms and onion. Cook them in most of the oil until the liquid evaporates. Stir in the garlic and oregano, then let cool for a few minutes. Mash half the drained lentils and mix with the remaining lentils, mushrooms, oats and eggs. Pack into the loaf pan and bake 35–45 minutes, until the centre reaches 74°C. Rest 8 minutes before slicing. Steam the green beans and toss with the remaining oil. Divide the loaf and beans between two plates."
+    },
+    {
+      "id": "pantry-salmon-potato-cakes-lemon-peas",
+      "name": "Salmon and Potato Cakes with Lemon Peas",
+      "minutes": 40,
+      "tags": [
+        "seafood",
+        "skillet",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Canned pink salmon, drained (boneless skinless)": 190,
+        "Potatoes": 420,
+        "Eggs": 50,
+        "Rolled oats": 30,
+        "Frozen peas": 240,
+        "Green onions": 30,
+        "Lemon": 38,
+        "Cooking oil": 16
+      },
+      "instructions": "Cube and boil the potatoes until tender, about 12 minutes. Drain well and mash. Fold in drained flaked salmon, beaten egg, oats and sliced green onions. Shape four cakes. Pan-fry in the oil over medium heat until crisp on both sides and 74°C at the centre. Steam the peas, toss them with half the lemon juice and split between two plates with two cakes each. Serve with the remaining lemon cut into wedges."
+    },
+    {
+      "id": "pantry-turkey-rice-stuffed-peppers",
+      "name": "Turkey and Brown Rice Stuffed Peppers",
+      "minutes": 60,
+      "tags": [
+        "poultry",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Brown rice (dry)": 90,
+        "Red bell pepper": 340,
+        "Crushed canned tomatoes": 200,
+        "Marble cheddar": 50,
+        "Onion": 90,
+        "Jarred minced garlic": 10,
+        "Dried oregano": 2,
+        "Cooking oil": 12
+      },
+      "instructions": "Heat the oven to 200°C and start the brown rice. Halve the peppers lengthwise and remove the seeds. Bake cut-side up for 15 minutes. Soften diced onion in oil, add garlic and turkey, and cook the crumbled meat to 74°C. Stir in tomatoes, oregano and cooked rice. Fill the pepper halves, top with cheddar and bake 12–15 minutes, until bubbling and heated to 74°C in the centre. Divide the pepper halves between two servings."
+    },
+    {
+      "id": "pantry-white-bean-cabbage-cheddar-gratin",
+      "name": "White Bean, Cabbage and Cheddar Gratin",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "beans"
+      ],
+      "ingredients": {
+        "White beans canned drained": 340,
+        "Cabbage": 340,
+        "Marble cheddar": 65,
+        "Milk 2% fortified": 180,
+        "Whole wheat bread": 90,
+        "Onion": 90,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 205°C. Shred the cabbage and dice the onion. Sauté both in the oil until the cabbage softens. Stir in the garlic and drained beans. Add the milk and half the grated cheddar and simmer 3 minutes. Transfer to a small baking dish. Tear the bread into coarse crumbs and scatter with the remaining cheddar. Bake 15–18 minutes, until browned and bubbling, then divide the gratin in two."
+    },
+    {
+      "id": "pantry-pea-broccoli-cheddar-soup",
+      "name": "Broccoli, Green Pea and Cheddar Soup",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "soup",
+        "one pot"
+      ],
+      "ingredients": {
+        "Marble cheddar": 80,
+        "Broccoli": 300,
+        "Frozen peas": 300,
+        "Milk 2% fortified": 240,
+        "Whole wheat bread": 130,
+        "Onion": 100,
+        "Cooking oil": 12
+      },
+      "instructions": "Dice the onion and soften it in the oil. Chop the broccoli, including the tender part of its stem. Add the broccoli and 250 mL water and simmer for 10 minutes. Add the peas and simmer another 5 minutes. Blend until smooth and stir in the milk over low heat. Melt in most of the grated cheddar and keep the remainder for the top. Toast the bread, then split the soup, cheddar and toast between two servings."
+    },
+    {
+      "id": "pantry-beef-eggplant-tomato-skillet",
+      "name": "Beef, Eggplant and Tomato Skillet with Toast",
+      "minutes": 35,
+      "tags": [
+        "beef",
+        "skillet",
+        "one pan"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 220,
+        "Eggplant": 410,
+        "Crushed canned tomatoes": 340,
+        "Whole wheat bread": 140,
+        "Onion": 100,
+        "Jarred minced garlic": 11,
+        "Dried oregano": 3,
+        "Cooking oil": 18
+      },
+      "instructions": "Dice the eggplant and onion. Brown the eggplant in half the oil in a broad skillet, then set it aside. Soften the onion in the remaining oil and crumble in the beef. Cook to 71°C, then stir in the garlic, oregano, eggplant and tomatoes. Simmer uncovered for about 12 minutes, until the eggplant is tender and the sauce thick. Toast the bread and divide it and the skillet mixture between two plates."
+    },
+    {
+      "id": "pantry-chickpea-potato-patties-carrot-slaw",
+      "name": "Chickpea and Potato Patties with Carrot Slaw",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "bright"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 300,
+        "Potatoes": 330,
+        "Eggs": 50,
+        "Rolled oats": 38,
+        "Carrots": 240,
+        "Plain yogurt": 130,
+        "Lemon": 25,
+        "Ground cumin": 4,
+        "Cooking oil": 14
+      },
+      "instructions": "Dice and boil the potatoes until tender. Drain and mash them with the drained chickpeas. Add the egg, oats and cumin and form six small patties. Pan-fry in the oil over medium heat until golden and 74°C at the centre, about 5 minutes per side. Grate the carrots and toss them with the yogurt and lemon juice. Divide the patties and slaw between two plates."
+    },
+    {
+      "id": "pantry-turkey-mushroom-stroganoff",
+      "name": "Turkey and Mushroom Stroganoff",
+      "minutes": 40,
+      "tags": [
+        "poultry",
+        "pasta",
+        "skillet"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Mushrooms fresh": 250,
+        "Pasta dry": 145,
+        "Onion": 100,
+        "Plain yogurt": 130,
+        "Milk 2% fortified": 140,
+        "Jarred minced garlic": 10,
+        "Yellow mustard": 10,
+        "Whole wheat flour": 12,
+        "Cooking oil": 14
+      },
+      "instructions": "Boil the pasta and save a little cooking water. Brown the sliced mushrooms in half the oil, then transfer them to a bowl. Soften diced onion in the remaining oil, add the garlic and crumble in the turkey. Cook the turkey to 74°C. Stir in the flour, then the milk a little at a time. Return the mushrooms and simmer for 4 minutes. Remove from the heat and stir in the yogurt and mustard. Loosen with pasta water if needed. Divide the cooked pasta and sauce between two plates."
+    },
+    {
+      "id": "pantry-red-lentil-carrot-crepes",
+      "name": "Red Lentil Crêpes with Carrot, Spinach and Cucumber Yogurt",
+      "minutes": 165,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "lentils"
+      ],
+      "ingredients": {
+        "Red lentils (dry)": 150,
+        "Carrots": 200,
+        "Spinach": 140,
+        "Cucumber": 180,
+        "Plain yogurt": 160,
+        "Onion": 100,
+        "Ground cumin": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 16
+      },
+      "instructions": "Soak the lentils in cold water for 2 hours. Drain and rinse, then blend with about 180 mL fresh water and half the cumin until smooth and pourable. Grate the carrot and dice the onion. Soften them in half the oil, add the garlic and remaining cumin, then wilt the spinach. Grate and squeeze the cucumber and mix it with the yogurt. Wipe a nonstick skillet with the remaining oil. Pour and spread the batter to make four thin crêpes, cooking each on both sides until set. Fold the filling into the crêpes and serve two per person with cucumber yogurt."
+    },
+    {
+      "id": "pantry-braised-pork-black-bean-tostadas",
+      "name": "Pulled Pork and Black Bean Tostadas",
+      "minutes": 175,
+      "tags": [
+        "pork",
+        "braise",
+        "smoky"
+      ],
+      "ingredients": {
+        "Boneless pork shoulder (raw)": 240,
+        "Black beans canned": 210,
+        "Whole wheat tortilla": 160,
+        "Cabbage": 160,
+        "Onion": 100,
+        "Crushed canned tomatoes": 180,
+        "Lime": 35,
+        "Jarred minced garlic": 10,
+        "Smoked paprika": 4,
+        "Ground cumin": 3,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 160°C. Cut the boneless pork into large chunks. Sear in half the oil in a small lidded ovenproof pot. Add sliced onion, garlic, tomatoes, paprika, cumin and 100 mL water. Cover and braise until the pork shreds easily, about 2½ hours. Shred it into the sauce and simmer with the drained black beans until hot and thick. Raise the oven to 205°C, brush the tortillas with the remaining oil and bake until crisp, about 8 minutes, turning once. Toss shredded cabbage with the lime juice. Divide the pork and beans over the crisp tortillas and top with the slaw."
+    },
+    {
+      "id": "pantry-haddock-corn-potato-chowder",
+      "name": "Haddock, Corn and Potato Chowder",
+      "minutes": 40,
+      "tags": [
+        "seafood",
+        "chowder",
+        "one pot"
+      ],
+      "ingredients": {
+        "Haddock fillets (raw)": 220,
+        "Potatoes": 360,
+        "Frozen corn kernels": 170,
+        "Milk 2% fortified": 350,
+        "Onion": 120,
+        "Carrots": 120,
+        "Whole wheat flour": 14,
+        "Dried thyme": 2,
+        "Cooking oil": 14
+      },
+      "instructions": "Dice the potato, carrot and onion. Soften the onion and carrot in the oil for 5 minutes. Stir in the flour, then slowly add the milk and 180 mL water. Add the potatoes and thyme and simmer gently until the potatoes are tender. Stir in the corn and bite-sized haddock pieces. Simmer until the thickest piece of fish reaches 70°C. Crush a few potato cubes against the side of the pot, stir to thicken, then divide between two bowls."
+    },
+    {
+      "id": "pantry-tofu-crouton-lemon-yogurt-salad",
+      "name": "Crispy Tofu and Crouton Salad with Lemon Yogurt",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "salad",
+        "bright"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 340,
+        "Cabbage": 220,
+        "Cucumber": 200,
+        "Whole wheat bread": 130,
+        "Plain yogurt": 150,
+        "Lemon": 36,
+        "Jarred minced garlic": 8,
+        "Yellow mustard": 8,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C. Pat the tofu dry and cube it. Toss it with two-thirds of the oil and roast for 15 minutes. Cube the bread, toss with the rest of the oil and add to the tray. Turn the tofu and roast 8–10 minutes more, until both are golden. Shred the cabbage and cut the cucumber into thin half-moons. Whisk the yogurt with lemon juice, jarred garlic and mustard. Toss the vegetables with the dressing and divide between two plates. Top with warm tofu and croutons."
+    },
+    {
+      "id": "pantry-beef-barley-cabbage-rolls",
+      "name": "Beef and Barley Cabbage Rolls",
+      "minutes": 75,
+      "tags": [
+        "beef",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 220,
+        "Pearled barley (dry)": 100,
+        "Cabbage": 300,
+        "Crushed canned tomatoes": 410,
+        "Onion": 110,
+        "Jarred minced garlic": 10,
+        "Dried oregano": 2,
+        "Cooking oil": 12
+      },
+      "instructions": "Cook the barley according to the package and drain it. Heat the oven to 190°C. Blanch six large cabbage leaves until pliable and shave down thick ribs. Soften diced onion in the oil. Mix half the onion with the beef and cooked barley. Stir the garlic, tomatoes and oregano into the remaining onion and spoon half the sauce into a small baking dish. Fill and roll the leaves around the beef mixture. Set them seam-side down, cover with the remaining sauce and bake covered for 30–40 minutes, until the filling in the largest roll reaches 71°C. Divide the rolls and sauce into two servings."
+    },
+    {
+      "id": "pantry-cheddar-rarebit-carrot-cucumber-slaw",
+      "name": "Cheddar Rarebit with Carrot and Cucumber Slaw",
+      "minutes": 25,
+      "tags": [
+        "vegetarian",
+        "broiled",
+        "dairy"
+      ],
+      "ingredients": {
+        "Marble cheddar": 120,
+        "Whole wheat bread": 160,
+        "Milk 2% fortified": 170,
+        "Whole wheat flour": 12,
+        "Yellow mustard": 10,
+        "Carrots": 180,
+        "Cucumber": 180,
+        "Lemon": 30,
+        "Cooking oil": 15
+      },
+      "instructions": "Toast four thick slices of bread. Whisk the flour into two-thirds of the oil over medium heat and gradually whisk in the milk. Simmer for 2 minutes, remove from the heat and stir in grated cheddar and mustard until smooth. Spread the cheese sauce across the toast and broil just until spotted brown. Grate the carrots and slice the cucumber, then toss with lemon juice and remaining oil. Serve two slices and half the slaw per person."
+    },
+    {
+      "id": "pantry-trout-warm-barley-cucumber",
+      "name": "Pan-Seared Trout with Warm Barley and Cucumber",
+      "minutes": 40,
+      "tags": [
+        "seafood",
+        "skillet",
+        "bright"
+      ],
+      "ingredients": {
+        "Rainbow trout fillets (raw)": 230,
+        "Pearled barley (dry)": 125,
+        "Cucumber": 210,
+        "Plain yogurt": 120,
+        "Lemon": 38,
+        "Green onions": 35,
+        "Cooking oil": 14
+      },
+      "instructions": "Cook the barley according to the package and drain. Thinly slice cucumber and green onions. Toss the warm barley with the cucumber, most of the onions, yogurt and half the lemon juice. Pat the trout dry. Sear it skin-side down in the oil over medium-high heat until the skin crisps, then turn to finish to 70°C in the thickest part. Divide between two plates and serve with the barley, remaining onions and lemon wedges."
+    },
+    {
+      "id": "pantry-kidney-bean-cornbread-skillet",
+      "name": "Kidney Bean and Corn Cornbread Skillet",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "beans"
+      ],
+      "ingredients": {
+        "Kidney beans canned drained": 300,
+        "Frozen corn kernels": 140,
+        "Yellow cornmeal (whole grain)": 110,
+        "Crushed canned tomatoes": 300,
+        "Milk 2% fortified": 140,
+        "Eggs": 50,
+        "Marble cheddar": 45,
+        "Onion": 100,
+        "Smoked paprika": 4,
+        "Baking powder": 5,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 200°C. Soften chopped onion in half the oil in a small ovenproof skillet. Stir in drained beans, corn, tomatoes and paprika. Simmer until thick, about 8 minutes. Whisk the cornmeal with baking powder, then stir in the beaten egg, milk, grated cheddar and remaining oil. Let stand 5 minutes. Spread the batter over the hot bean mixture and bake 18–22 minutes, until golden, set, and at least 74°C in the centre. Rest 5 minutes and divide the skillet in half."
+    },
+    {
+      "id": "pantry-lemon-breaded-pork-cutlets",
+      "name": "Lemon-Crumb Pork Cutlets with Green Beans",
+      "minutes": 35,
+      "tags": [
+        "pork",
+        "oven baked",
+        "bright"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 240,
+        "Whole wheat bread": 110,
+        "Eggs": 50,
+        "Green beans": 320,
+        "Potatoes": 330,
+        "Lemon": 35,
+        "Dried oregano": 2,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Cut the potatoes into small wedges, toss with half the oil and roast. Blitz toasted bread to crumbs and mix with oregano and lemon zest. Slice the pork into four cutlets, flatten slightly, then coat with beaten egg and the crumbs. Brush with the remaining oil and add to the tray after the potatoes have roasted 12 minutes. Bake until crisp and 71°C in the centre, about 12–15 minutes, turning once. Steam the beans. Divide the pork, wedges and beans between two plates and finish with lemon juice."
+    },
+    {
+      "id": "pantry-egg-salad-toast-roast-carrots",
+      "name": "Egg Salad Toasts with Paprika-Roasted Carrots",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "oven roasted",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 250,
+        "Whole wheat bread": 160,
+        "Carrots": 380,
+        "Plain yogurt": 110,
+        "Green onions": 35,
+        "Yellow mustard": 12,
+        "Smoked paprika": 4,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 220°C. Cut the carrots into sticks and toss with the oil and paprika. Roast for 20–25 minutes, turning once. Boil the eggs until the yolks are firm, about 11 minutes, then cool in cold water, peel and chop. Fold the eggs into the yogurt, mustard and sliced green onions. Toast the bread, divide the egg salad over four slices and serve two per person with the roasted carrots."
+    },
+    {
+      "id": "pantry-chicken-carrot-pea-rice-pilaf",
+      "name": "Chicken, Carrot and Pea Brown Rice Pilaf",
+      "minutes": 55,
+      "tags": [
+        "poultry",
+        "one pot",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 220,
+        "Brown rice (dry)": 135,
+        "Carrots": 230,
+        "Frozen peas": 170,
+        "Onion": 100,
+        "Jarred minced garlic": 10,
+        "Dried thyme": 2,
+        "Lemon": 24,
+        "Cooking oil": 14
+      },
+      "instructions": "Dice the chicken, carrot and onion. In a heavy lidded pan, cook the chicken in half the oil to 74°C, then transfer to a clean plate. Add the remaining oil and soften the onion and carrot. Stir in garlic, thyme and rice, then add water according to the rice package. Cover and simmer until the rice is tender. Stir in the peas and cooked chicken, cover and heat until steaming throughout and the chicken reaches 74°C again. Squeeze over the lemon and divide into two bowls."
+    },
+    {
+      "id": "pantry-chickpea-cabbage-minestrone",
+      "name": "Chickpea and Cabbage Minestrone",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "soup",
+        "one pot"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 310,
+        "Pasta dry": 100,
+        "Crushed canned tomatoes": 390,
+        "Cabbage": 210,
+        "Carrots": 180,
+        "Onion": 110,
+        "Jarred minced garlic": 10,
+        "Dried oregano": 3,
+        "Cooking oil": 16
+      },
+      "instructions": "Dice the carrots and onion, and shred the cabbage. Soften the onion and carrot in the oil. Add garlic, oregano, tomatoes and 450 mL water, then bring to a simmer. Stir in the cabbage and drained chickpeas and simmer for 10 minutes. Add small pasta shapes and cook until tender, stirring occasionally and adding a little water if needed. Divide the soup between two large bowls."
+    },
+    {
+      "id": "pantry-soy-ginger-mushroom-egg-noodles",
+      "name": "Soy-Ginger Mushroom and Egg Noodles",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "stir fry",
+        "ginger"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "Pasta dry": 140,
+        "Mushrooms fresh": 270,
+        "Spinach": 190,
+        "Ginger": 14,
+        "Jarred minced garlic": 8,
+        "Soy sauce": 22,
+        "Green onions": 35,
+        "Cooking oil": 16
+      },
+      "instructions": "Cook the noodles and reserve about 50 mL cooking water. Beat the eggs and cook in half the oil in a wide nonstick skillet, until the thin omelette is set and reaches 74°C. Slide it onto a clean board and slice into ribbons. Brown the sliced mushrooms in the remaining oil. Add grated ginger and garlic, then wilt the spinach. Toss in the noodles, soy sauce, egg ribbons and reserved cooking water. Divide between two bowls and finish with the sliced green onions."
+    },
+    {
+      "id": "pantry-turkey-burgers-carrot-slaw",
+      "name": "Turkey Burgers with Carrot Slaw and Sweet Potato Wedges",
+      "minutes": 40,
+      "tags": [
+        "poultry",
+        "skillet",
+        "burger"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Whole wheat burger buns": 130,
+        "Sweet potato": 320,
+        "Cabbage": 140,
+        "Carrots": 110,
+        "Plain yogurt": 100,
+        "Yellow mustard": 12,
+        "Lemon": 26,
+        "Smoked paprika": 3,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C. Cut the sweet potatoes into wedges, toss with two-thirds of the oil and half the paprika, and roast 25–30 minutes, turning once. Shred the cabbage and carrot, then toss with yogurt, half the mustard and the lemon juice. Mix the turkey with the remaining mustard and paprika and shape two patties. Fry in the rest of the oil over medium heat until the centres reach 74°C. Toast the buns. Put a patty and some slaw in each bun and divide the wedges and remaining slaw between two plates."
+    },
+    {
+      "id": "pantry-cabbage-scallion-egg-pancakes",
+      "name": "Cabbage and Scallion Egg Pancakes",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "Cabbage": 310,
+        "Carrots": 130,
+        "Green onions": 45,
+        "Whole wheat flour": 85,
+        "Plain yogurt": 140,
+        "Soy sauce": 12,
+        "Lemon": 20,
+        "Cooking oil": 18
+      },
+      "instructions": "Thinly shred the cabbage, grate the carrot, and slice the scallions. Whisk eggs, flour, and 45 mL water into a thick batter. Fold in the vegetables and most of the scallions. With the oil, cook four small, thin pancakes in a nonstick skillet over medium heat until browned on both sides and at least 74°C at the centre. Whisk the yogurt with soy sauce and lemon juice. Serve two pancakes per person with the yogurt and remaining scallions."
+    },
+    {
+      "id": "pantry-steak-potato-green-bean-hash",
+      "name": "Sirloin, Potato and Green Bean Hash",
+      "minutes": 40,
+      "tags": [
+        "beef",
+        "skillet",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Top sirloin steak, lean (raw)": 230,
+        "Potatoes": 420,
+        "Green beans": 200,
+        "Carrots": 150,
+        "Onion": 100,
+        "Yellow mustard": 12,
+        "Jarred minced garlic": 9,
+        "Cooking oil": 18
+      },
+      "instructions": "Dice the potato and carrot and boil them together for 6–8 minutes to start softening them. Drain and let steam dry. Pat the steak dry. Sear in a third of the oil, turning at least twice, until the thickest part reaches 71°C. Rest on a clean board. In the rest of the oil, brown the drained potato and carrot and diced onion. Stir in chopped green beans and garlic, add a splash of water, and cover until the beans are tender. Stir in the mustard. Slice the steak across the grain and divide it over two portions of hash."
+    },
+    {
+      "id": "pantry-crispy-tofu-coconut-carrot-mash",
+      "name": "Crispy Tofu with Coconut Carrot Mash",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "tofu"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 360,
+        "Carrots": 360,
+        "Potatoes": 240,
+        "Coconut milk canned": 135,
+        "Frozen peas": 170,
+        "Lime": 30,
+        "Ground cumin": 3,
+        "Whole wheat flour": 18,
+        "Cooking oil": 16
+      },
+      "instructions": "Peel and cube the carrots and potatoes. Boil until tender, then drain and mash with the coconut milk and cumin over gentle heat. Pat the tofu dry, cut it into cubes and toss lightly with the flour. Pan-fry in the oil, turning until golden on several sides. Steam the peas and squeeze the lime over the tofu. Serve over the mash with peas on the side, dividing the tofu and vegetables in two."
+    },
+    {
+      "id": "pantry-rosemary-pork-skewers-bulgur",
+      "name": "Lemon-Rosemary Pork Skewers with Bulgur",
+      "minutes": 45,
+      "tags": [
+        "pork",
+        "broiled",
+        "bright"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 240,
+        "Bulgur (dry)": 125,
+        "Red bell pepper": 200,
+        "Cucumber": 180,
+        "Lemon": 40,
+        "Jarred minced garlic": 9,
+        "Dried rosemary": 2,
+        "Cooking oil": 16
+      },
+      "instructions": "Cook the bulgur according to its package and set it aside. Cut the pork and red pepper into roughly 2.5 cm pieces. Toss them with half the oil, most of the lemon juice, garlic and crushed rosemary. Thread onto metal skewers, alternating pork and pepper. Broil on a rimmed pan, turning until the pork reaches 71°C at the centre. Dice the cucumber and fold into the bulgur with the remaining lemon and oil. Divide the bulgur and skewers on two plates."
+    },
+    {
+      "id": "pantry-white-bean-pepper-dip-cauliflower-pita",
+      "name": "Roasted Red Pepper White Bean Dip with Cauliflower and Pita",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "oven roasted",
+        "beans"
+      ],
+      "ingredients": {
+        "White beans canned drained": 320,
+        "Red bell pepper": 230,
+        "Cauliflower": 360,
+        "Whole wheat pita": 140,
+        "Lemon": 32,
+        "Jarred minced garlic": 8,
+        "Ground cumin": 3,
+        "Cooking oil": 22
+      },
+      "instructions": "Heat the oven to 225°C. Toss cauliflower florets with half the oil and cumin and spread on a sheet pan. Halve and seed the peppers and place cut-side down on the pan. Roast about 25 minutes until the cauliflower browns and the pepper skin blisters. Let the peppers cool briefly, then slip off the loose skin. Blend the peppers, drained white beans, garlic, lemon juice and remaining oil until thick and smooth. Warm the pitas, slice into wedges and divide the cauliflower, dip and pita in two."
+    },
+    {
+      "id": "pantry-ginger-scallion-steamed-cod",
+      "name": "Ginger-Scallion Steamed Cod with Rice and Broccoli",
+      "minutes": 45,
+      "tags": [
+        "seafood",
+        "steamed",
+        "ginger"
+      ],
+      "ingredients": {
+        "Atlantic cod fillets (raw)": 230,
+        "Brown rice (dry)": 130,
+        "Broccoli": 330,
+        "Ginger": 16,
+        "Green onions": 36,
+        "Soy sauce": 18,
+        "Cooking oil": 12
+      },
+      "instructions": "Cook the rice according to the package. Cut the ginger and green onions into thin strips. Set the cod on a heatproof plate with half the ginger and onions and place the plate on a rack above simmering water. Cover and steam until the fish reaches 70°C at the thickest point, about 8–12 minutes. Steam the broccoli until bright and tender. In a small pan warm the oil and briefly soften the remaining ginger and onions, then remove from the heat and stir in the soy sauce. Divide the rice, fish and broccoli into two servings and spoon the sauce over the fish."
+    },
+    {
+      "id": "pantry-mustard-lentils-brussels-cheddar",
+      "name": "Mustard Lentils with Roasted Brussels Sprouts and Cheddar",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "oven roasted",
+        "lentils"
+      ],
+      "ingredients": {
+        "Lentils cooked": 420,
+        "Brussels sprouts": 360,
+        "Marble cheddar": 65,
+        "Whole wheat bread": 110,
+        "Onion": 100,
+        "Yellow mustard": 16,
+        "Lemon": 35,
+        "Cooking oil": 20
+      },
+      "instructions": "Heat the oven to 220°C. Halve the Brussels sprouts and cut the onion into wedges. Toss with two-thirds of the oil and roast until browned and tender, about 25 minutes, turning once. Warm the drained lentils with a splash of water. Whisk mustard with lemon juice and the remaining oil, then toss with the lentils and roast vegetables. Fold in small cubes of cheddar. Divide into two bowls and serve with the bread toasted on the side."
+    },
+    {
+      "id": "pantry-orange-mustard-salmon-beets",
+      "name": "Orange-Mustard Salmon with Roasted Beets and Spinach",
+      "minutes": 50,
+      "tags": [
+        "seafood",
+        "oven roasted",
+        "bright"
+      ],
+      "ingredients": {
+        "Atlantic salmon fillets (raw)": 230,
+        "Beets": 400,
+        "Spinach": 220,
+        "Navel orange": 170,
+        "Yellow mustard": 16,
+        "Pearled barley (dry)": 105,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C. Cook the barley according to the package. Peel and dice the beets into 2 cm pieces, toss with half the oil and roast 25–30 minutes until tender. Peel and chop the orange, then mash half of it with the mustard. Brush the salmon with this mixture and roast on another pan until it reaches 70°C at the thickest point. Wilt the spinach in the remaining oil. Divide the barley, spinach, beets and fish between two plates and top the fish with the remaining orange segments."
+    },
+    {
+      "id": "pantry-potato-cheddar-pierogi-pea-onion",
+      "name": "Potato and Cheddar Pierogi with Peas and Onions",
+      "minutes": 80,
+      "tags": [
+        "vegetarian",
+        "dumplings",
+        "skillet"
+      ],
+      "ingredients": {
+        "Potatoes": 300,
+        "Marble cheddar": 80,
+        "Whole wheat flour": 130,
+        "Eggs": 50,
+        "Frozen peas": 190,
+        "Onion": 150,
+        "Plain yogurt": 110,
+        "Cooking oil": 18
+      },
+      "instructions": "Boil the peeled potato until tender. Drain and mash it with grated cheddar, then let cool. Set aside a spoonful of the flour for rolling. Mix the remaining flour with the egg and approximately 35 mL warm water to make a supple dough. Knead briefly, cover and rest for 15 minutes. Roll thinly and cut 12 circles. Enclose the filling and press the edges firmly shut. Boil in batches until the dumplings float and their dough is cooked through. In the oil, soften sliced onion, add the peas and drained pierogi, and cook until the peas are hot and the pierogi are lightly browned. Serve six per person with yogurt."
+    },
+    {
+      "id": "pantry-beef-onion-hand-pies",
+      "name": "Beef and Onion Hand Pies with Lemon Slaw",
+      "minutes": 65,
+      "tags": [
+        "beef",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 220,
+        "Whole wheat flour": 145,
+        "Plain yogurt": 145,
+        "Carrots": 130,
+        "Onion": 140,
+        "Cabbage": 210,
+        "Lemon": 35,
+        "Jarred minced garlic": 8,
+        "Dried thyme": 2,
+        "Baking powder": 5,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 200°C. Dice the onion and grate the carrot. Soften them in two-thirds of the oil, then add the beef, garlic and thyme. Break up the beef and cook to 71°C. Reduce until reasonably dry, then spread it on a clean plate to cool for a few minutes. Mix flour and baking powder, stir in the yogurt and roll into four small rounds. Fill with equal portions of the beef mixture, fold and firmly crimp. Bake 18–22 minutes until golden and the filling reaches 74°C. Thinly shred the cabbage and toss with the lemon juice and remaining oil. Serve two pies per person with the slaw."
+    },
+    {
+      "id": "pantry-chickpea-sweet-potato-pepita-salad",
+      "name": "Chickpea, Sweet Potato and Pumpkin Seed Salad",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "salad",
+        "oven roasted"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 340,
+        "Sweet potato": 330,
+        "Cucumber": 200,
+        "Tomatoes fresh": 180,
+        "Pumpkin seed kernels (dried)": 45,
+        "Lemon": 36,
+        "Yellow mustard": 13,
+        "Smoked paprika": 3,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C. Dice the sweet potato, toss with half the oil and paprika and roast for 22–28 minutes until browned and tender. Toast the pumpkin seeds in a dry skillet, shaking until they smell nutty, and transfer them to a plate. Dice the cucumber and tomatoes and toss with the drained chickpeas. Whisk the mustard, lemon juice and remaining oil. Add the warm sweet potato and dressing. Divide in half and scatter the seeds over both portions."
+    },
+    {
+      "id": "pantry-tomato-chicken-spinach-orzo",
+      "name": "Tomato, Chicken and Spinach Orzo Skillet",
+      "minutes": 35,
+      "tags": [
+        "poultry",
+        "pasta",
+        "skillet"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 220,
+        "Pasta dry": 140,
+        "Spinach": 200,
+        "Crushed canned tomatoes": 360,
+        "Onion": 120,
+        "Marble cheddar": 34,
+        "Jarred minced garlic": 12,
+        "Dried oregano": 3,
+        "Cooking oil": 14
+      },
+      "instructions": "Dice the chicken and onion. Use orzo or another small pasta shape. Soften the onion in the oil and add the chicken. Stir until the chicken is browned and reaches 74°C. Add the garlic, oregano, tomatoes, dry orzo and 300 mL water. Simmer uncovered, stirring frequently and adding water as needed, until the pasta is tender. Fold in the spinach and cook until wilted. Divide between two bowls and finish with grated cheddar."
+    },
+    {
+      "id": "pantry-black-bean-corn-acorn-squash",
+      "name": "Black Bean and Corn Stuffed Acorn Squash",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "beans"
+      ],
+      "ingredients": {
+        "Acorn squash (raw edible flesh)": 460,
+        "Black beans canned": 310,
+        "Frozen corn kernels": 160,
+        "Marble cheddar": 55,
+        "Plain yogurt": 95,
+        "Green onions": 30,
+        "Lime": 32,
+        "Ground cumin": 3,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Split an acorn squash large enough to yield about 460 g flesh and scoop out the seeds. Brush the cut surfaces with oil and roast cut-side down about 25–35 minutes until tender. In a skillet, warm the drained beans and corn with the cumin and a splash of water. Turn the halves over and fill them with the mixture. Top with grated cheddar and return to the oven until the cheese melts. Stir lime juice through the yogurt. Serve one half per person with yogurt and sliced green onions."
+    },
+    {
+      "id": "pantry-turkey-cauliflower-keema",
+      "name": "Turkey, Cauliflower and Pea Keema",
+      "minutes": 50,
+      "tags": [
+        "poultry",
+        "spiced",
+        "skillet"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Cauliflower": 320,
+        "Frozen peas": 160,
+        "Brown rice (dry)": 110,
+        "Crushed canned tomatoes": 270,
+        "Onion": 120,
+        "Jarred minced garlic": 10,
+        "Ginger": 12,
+        "Ground cumin": 4,
+        "Smoked paprika": 3,
+        "Cooking oil": 14
+      },
+      "instructions": "Start the brown rice according to the package. Finely dice the onion and chop the cauliflower into small florets. Soften the onion in the oil, then stir in garlic, grated ginger, cumin and paprika. Add the turkey and break it up over medium heat until the meat reaches 74°C. Add tomatoes, cauliflower and 80 mL water. Cover and simmer until the cauliflower is tender, then stir in peas and heat through. Divide the keema over two bowls of rice."
+    },
+    {
+      "id": "pantry-mustard-pork-broccoli-polenta",
+      "name": "Mustard Pork Tenderloin with Broccoli and Polenta",
+      "minutes": 35,
+      "tags": [
+        "pork",
+        "skillet",
+        "quick"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 230,
+        "Yellow cornmeal (whole grain)": 125,
+        "Broccoli": 320,
+        "Milk 2% fortified": 260,
+        "Onion": 80,
+        "Yellow mustard": 20,
+        "Jarred minced garlic": 8,
+        "Plain yogurt": 100,
+        "Cooking oil": 15
+      },
+      "instructions": "Bring the milk and 480 mL water to a simmer. Whisk in the cornmeal gradually and cook over low heat until smooth and tender, stirring frequently. Steam the broccoli. Cut the pork into medallions, brown them in half the oil and transfer them to a plate. Soften finely chopped onion and garlic in the remaining oil. Stir in mustard and 60 mL water, return the pork and simmer until it reaches 71°C. Off the heat stir in the yogurt without boiling the sauce. Spoon pork and sauce over two servings of polenta and add broccoli."
+    },
+    {
+      "id": "pantry-savory-cheddar-corn-oats",
+      "name": "Savory Cheddar, Corn and Scallion Oats",
+      "minutes": 25,
+      "tags": [
+        "vegetarian",
+        "one pot",
+        "dairy"
+      ],
+      "ingredients": {
+        "Marble cheddar": 90,
+        "Rolled oats": 130,
+        "Frozen corn kernels": 170,
+        "Milk 2% fortified": 260,
+        "Green onions": 55,
+        "Smoked paprika": 3,
+        "Cooking oil": 7
+      },
+      "instructions": "Thinly slice the scallions and reserve some green tops. Soften the remaining scallions in oil, stir in paprika and corn, then add the oats, milk and 230 mL water. Simmer over low heat, stirring, until the oats are tender and creamy, about 10 minutes. Fold in the grated cheddar and stir until it melts. Divide into two bowls and scatter the reserved scallion greens over both."
+    },
+    {
+      "id": "pantry-tomato-cheddar-egg-migas",
+      "name": "Tomato and Cheddar Egg Migas",
+      "minutes": 25,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 250,
+        "Whole wheat tortilla": 140,
+        "Tomatoes fresh": 220,
+        "Marble cheddar": 50,
+        "Onion": 100,
+        "Red bell pepper": 150,
+        "Lime": 25,
+        "Cooking oil": 17
+      },
+      "instructions": "Cut the tortillas into short strips. Brown them in half the oil in a wide skillet until crisp and transfer to a plate. Dice the onion, pepper and tomatoes. Soften the onion and pepper in the remaining oil, then stir in the tomatoes and cook until the excess liquid evaporates. Beat the eggs, add them to the skillet and gently scramble with the vegetables to 74°C. Fold in the crisp strips and grated cheddar just before serving. Divide into two portions and serve with lime."
+    },
+    {
+      "id": "pantry-sirloin-mushroom-barley-soup",
+      "name": "Sirloin, Mushroom and Barley Soup",
+      "minutes": 65,
+      "tags": [
+        "beef",
+        "soup",
+        "one pot"
+      ],
+      "ingredients": {
+        "Top sirloin steak, lean (raw)": 225,
+        "Pearled barley (dry)": 115,
+        "Mushrooms fresh": 230,
+        "Carrots": 200,
+        "Onion": 130,
+        "Crushed canned tomatoes": 170,
+        "Jarred minced garlic": 10,
+        "Dried thyme": 2,
+        "Cooking oil": 16
+      },
+      "instructions": "Dice the steak, carrots and onion and slice the mushrooms. Brown the beef in batches in half the oil and set aside. Sauté mushrooms in the remaining oil until they take on colour, then add carrots, onion, garlic and thyme. Add tomatoes, barley and about 850 mL water. Cover and simmer until barley is almost tender, about 35 minutes. Return the beef and simmer until it reaches 71°C and the barley is tender. Add water if needed and divide into two bowls."
+    },
+    {
+      "id": "pantry-coconut-lime-poached-salmon",
+      "name": "Coconut-Lime Poached Salmon with Spinach and Rice",
+      "minutes": 40,
+      "tags": [
+        "seafood",
+        "poached",
+        "ginger"
+      ],
+      "ingredients": {
+        "Atlantic salmon fillets (raw)": 230,
+        "Rice dry": 115,
+        "Coconut milk canned": 170,
+        "Spinach": 220,
+        "Onion": 105,
+        "Lime": 40,
+        "Ginger": 12,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 8
+      },
+      "instructions": "Cook the rice according to the package. Thinly slice the onion and sauté in oil until soft. Add grated ginger and the garlic, then stir in coconut milk and 130 mL water. Bring to a gentle simmer. Place the salmon in the broth, cover and poach gently until it reaches 70°C in the thickest part. Lift the salmon out, wilt the spinach in the broth and squeeze in the lime. Divide fish, rice, spinach and broth between two bowls."
+    },
+    {
+      "id": "pantry-ginger-tofu-beet-rice-bowls",
+      "name": "Ginger Tofu, Beet and Cucumber Rice Bowls",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "bowl",
+        "ginger"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 350,
+        "Brown rice (dry)": 115,
+        "Beets": 280,
+        "Cucumber": 210,
+        "Green onions": 40,
+        "Ginger": 16,
+        "Lime": 32,
+        "Soy sauce": 18,
+        "Cooking oil": 20
+      },
+      "instructions": "Heat the oven to 220°C and start the rice according to the package. Peel and dice the beets. Toss them with half the oil and roast about 30 minutes until tender. Pat the tofu dry, cube it and pan-fry in the rest of the oil until browned. Whisk grated ginger, soy sauce and lime juice. Slice cucumber and green onions. Divide rice, beets, tofu and cucumber between two bowls, then spoon the dressing over both and scatter the scallions on top."
+    },
+    {
+      "id": "pantry-caramelized-onion-lentil-pitas",
+      "name": "Caramelized Onion and Lentil Stuffed Pitas",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "lentils"
+      ],
+      "ingredients": {
+        "Lentils cooked": 360,
+        "Onion": 250,
+        "Whole wheat pita": 150,
+        "Cabbage": 160,
+        "Plain yogurt": 130,
+        "Lemon": 35,
+        "Ground cumin": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 16
+      },
+      "instructions": "Thinly slice the onions and cook them in the oil over medium-low heat until soft and golden, about 25 minutes, adding a splash of water if they catch. Stir in cumin, garlic and drained cooked lentils and heat through. Thinly shred the cabbage. Stir the lemon juice into the yogurt and toss half with the cabbage. Warm the pitas, halve them and fill with lentils, slaw and the rest of the yogurt. Serve two halves per person."
+    },
+    {
+      "id": "pantry-haddock-paprika-cauliflower-chickpeas",
+      "name": "Paprika Haddock with Roasted Cauliflower and Chickpeas",
+      "minutes": 40,
+      "tags": [
+        "seafood",
+        "sheet pan",
+        "paprika"
+      ],
+      "ingredients": {
+        "Haddock fillets (raw)": 225,
+        "Cauliflower": 350,
+        "Chickpeas canned drained": 265,
+        "Whole wheat pita": 120,
+        "Lemon": 34,
+        "Smoked paprika": 5,
+        "Ground cumin": 3,
+        "Cooking oil": 17
+      },
+      "instructions": "Heat the oven to 220°C. Pat the drained chickpeas dry. Toss cauliflower florets and chickpeas with three-quarters of the oil, cumin and most of the paprika. Spread on a tray and roast for 18 minutes. Brush the haddock with the remaining oil and paprika, add it to the tray and roast until the fish reaches 70°C and the vegetables are browned, about 9–12 minutes. Warm the pitas, then divide fish, cauliflower, chickpeas and pita between two plates and finish with lemon."
+    },
+    {
+      "id": "pantry-turkey-spinach-stuffed-shells",
+      "name": "Turkey and Spinach Stuffed Pasta Shells",
+      "minutes": 55,
+      "tags": [
+        "poultry",
+        "oven baked",
+        "pasta"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 215,
+        "Pasta dry": 135,
+        "Spinach": 190,
+        "Plain yogurt": 125,
+        "Marble cheddar": 55,
+        "Crushed canned tomatoes": 385,
+        "Onion": 105,
+        "Jarred minced garlic": 10,
+        "Dried oregano": 3,
+        "Cooking oil": 12
+      },
+      "instructions": "Heat the oven to 200°C. Use dry jumbo shells and boil just until flexible, then drain. In the oil soften diced onion and garlic. Add the turkey and cook, breaking it up, to 74°C. Wilt the spinach in the pan, take off the heat and let it cool briefly before stirring in yogurt and half the cheddar. Mix tomatoes and oregano and spread most of this sauce in a small baking dish. Fill the shells, set them in the sauce and top with the rest of the sauce and cheddar. Cover and bake until the filling reaches 74°C. Uncover briefly to brown and divide in two."
+    },
+    {
+      "id": "pantry-white-bean-spinach-cornmeal-dumplings",
+      "name": "White Bean and Spinach Stew with Cornmeal Dumplings",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "stew",
+        "dumplings"
+      ],
+      "ingredients": {
+        "White beans canned drained": 340,
+        "Spinach": 180,
+        "Yellow cornmeal (whole grain)": 72,
+        "Whole wheat flour": 58,
+        "Milk 2% fortified": 82,
+        "Eggs": 50,
+        "Crushed canned tomatoes": 380,
+        "Onion": 120,
+        "Baking powder": 5,
+        "Dried thyme": 2,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 16
+      },
+      "instructions": "Soften the diced onion in half the oil. Add thyme, garlic, tomatoes, drained beans and 320 mL water and simmer for 12 minutes. Stir in the spinach until wilted. Whisk cornmeal, flour and baking powder, then stir in milk, beaten egg and the remaining oil just until combined. Spoon eight small mounds of batter onto the simmering stew. Cover and simmer gently until the dumplings are cooked through and their centres reach 74°C, about 12–15 minutes. Divide the stew and dumplings between two bowls."
+    },
+    {
+      "id": "pantry-lemon-chickpea-mushroom-barley-risotto",
+      "name": "Lemon Chickpea and Mushroom Barley Risotto",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "one pot",
+        "chickpeas"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 290,
+        "Pearled barley (dry)": 120,
+        "Mushrooms fresh": 280,
+        "Onion": 120,
+        "Marble cheddar": 50,
+        "Lemon": 36,
+        "Parsley fresh": 16,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 18
+      },
+      "instructions": "Slice the mushrooms and brown them in half the oil, then transfer to a plate. Soften diced onion in the remaining oil. Add garlic and barley and stir for a minute. Add about 550 mL hot water and simmer, stirring occasionally and topping up the water if needed, until the barley is chewy-tender and the mixture spoons like risotto. Stir in drained chickpeas and the mushrooms and heat through. Off the heat add grated cheddar, lemon juice and chopped parsley. Divide between two bowls."
+    },
+    {
+      "id": "pantry-whole-wheat-pork-cabbage-potstickers",
+      "name": "Pork and Cabbage Potstickers",
+      "minutes": 75,
+      "tags": [
+        "pork",
+        "pan steamed",
+        "dumplings"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 215,
+        "Whole wheat flour": 150,
+        "Cabbage": 190,
+        "Green onions": 45,
+        "Ginger": 15,
+        "Soy sauce": 23,
+        "Lime": 25,
+        "Cooking oil": 18
+      },
+      "instructions": "Set aside a spoonful of flour for rolling, then mix the rest with about 82 mL hot water to make a firm dough. Knead briefly, cover and rest for 20 minutes. Shred the cabbage, microwave it until just wilted, cool and squeeze it dry. Mince the pork finely with a knife. Mix with the cabbage, most of the scallions, half the grated ginger and half the soy sauce. Divide the dough into 14 pieces and roll them into thin circles. Add a small spoonful of filling to each and seal firmly. Brown the bottoms in the oil in a nonstick skillet. Add 110 mL water, cover and steam until the pork in the largest dumpling reaches 71°C. Uncover to crisp the bottoms. Mix the remaining soy, ginger and scallions with lime juice and serve seven potstickers each."
+    },
+    {
+      "id": "pantry-tomato-spinach-egg-drop-soup",
+      "name": "Tomato and Spinach Egg Drop Soup with Cheddar Toast",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "soup",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "Crushed canned tomatoes": 385,
+        "Spinach": 165,
+        "Whole wheat bread": 160,
+        "Marble cheddar": 65,
+        "Green onions": 45,
+        "Jarred minced garlic": 8,
+        "Ginger": 10,
+        "Cooking oil": 12
+      },
+      "instructions": "Separate the scallion whites and greens and slice both. Soften the whites, grated ginger and garlic in the oil. Add tomatoes and 420 mL water and simmer for 10 minutes. Add spinach. Beat the eggs, bring the soup to a steady simmer and stir in one direction while drizzling in the eggs. Continue simmering until the egg ribbons are completely set and the soup is at least 74°C. Toast the bread, top with cheddar and broil until melted. Divide the soup and toast into two servings and sprinkle over the scallion greens."
+    },
+    {
+      "id": "pantry-turkey-beet-cabbage-borscht",
+      "name": "Turkey, Beet and Cabbage Borscht",
+      "minutes": 55,
+      "tags": [
+        "poultry",
+        "soup",
+        "one pot"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Beets": 320,
+        "Cabbage": 240,
+        "Potatoes": 330,
+        "Carrots": 170,
+        "Onion": 120,
+        "Crushed canned tomatoes": 170,
+        "Plain yogurt": 100,
+        "Lemon": 35,
+        "Jarred minced garlic": 10,
+        "Cooking oil": 16
+      },
+      "instructions": "Peel the beets and cut into matchsticks. Dice the potatoes, carrot and onion and shred the cabbage. Soften onion and carrot in the oil, stir in garlic, then crumble in the turkey and cook to 74°C. Add beets, potatoes, tomatoes and 800 mL water. Simmer for 18 minutes, add cabbage and simmer until the vegetables are tender. Squeeze in the lemon juice and divide the soup between two bowls. Add a spoonful of plain yogurt to each."
+    },
+    {
+      "id": "pantry-finnish-mushroom-cheddar-oven-pancake",
+      "name": "Finnish-Style Mushroom and Cheddar Oven Pancake",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "Mushrooms fresh": 250,
+        "Milk 2% fortified": 270,
+        "Whole wheat flour": 105,
+        "Marble cheddar": 75,
+        "Spinach": 160,
+        "Green onions": 40,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Whisk eggs, milk and flour until smooth and let the batter stand while you slice the vegetables. Brown the mushrooms and sliced green onions in half the oil. Brush a metal baking pan with most of the remaining oil, pour in the batter and scatter the mushrooms and grated cheddar on top. Bake 20–25 minutes until puffed and at least 74°C in the centre. Wilt the spinach in the remaining oil. Cut the pancake in half and serve each portion with spinach."
+    },
+    {
+      "id": "pantry-pork-medallions-onion-oats-peas",
+      "name": "Pork Medallions with Toasted Onion Oats and Peas",
+      "minutes": 35,
+      "tags": [
+        "pork",
+        "skillet",
+        "quick"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 230,
+        "Rolled oats": 120,
+        "Frozen peas": 250,
+        "Onion": 170,
+        "Lemon": 35,
+        "Parsley fresh": 16,
+        "Dried thyme": 2,
+        "Cooking oil": 18
+      },
+      "instructions": "Thinly slice the onion and cook it in half the oil until soft and golden. Stir in the oats and thyme and toast over low heat until fragrant. Add about 190 mL water in small splashes, stirring until the oats are tender and still separate. Cut the pork into medallions. In another skillet sear them in the remaining oil and turn until the centres reach 71°C. Steam the peas. Squeeze lemon over the pork, chop the parsley and stir it into the oats, then divide pork, oats and peas between two plates."
+    },
+    {
+      "id": "pantry-crispy-tofu-parsley-pea-bulgur",
+      "name": "Crispy Tofu with Parsley and Pea Bulgur",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "grain salad",
+        "bright"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 340,
+        "Bulgur (dry)": 120,
+        "Frozen peas": 200,
+        "Cucumber": 200,
+        "Parsley fresh": 30,
+        "Lemon": 35,
+        "Jarred minced garlic": 8,
+        "Whole wheat flour": 18,
+        "Cooking oil": 18
+      },
+      "instructions": "Cook the bulgur according to the package and steam the peas. Pat the tofu dry, cut it into cubes and toss lightly with the flour. Fry in two-thirds of the oil, turning until several sides are crisp. Dice the cucumber and chop the parsley. Stir the lemon juice, jarred garlic and remaining oil through the bulgur, then fold in the cucumber, parsley and peas. Divide between two bowls and top with tofu."
+    },
+    {
+      "id": "pantry-crispy-potato-rosti-beef-cabbage",
+      "name": "Crispy Potato Rösti with Beef and Cabbage",
+      "minutes": 40,
+      "tags": [
+        "beef",
+        "skillet",
+        "potatoes"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 210,
+        "Potatoes": 470,
+        "Cabbage": 280,
+        "Onion": 115,
+        "Whole wheat flour": 22,
+        "Yellow mustard": 15,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 20
+      },
+      "instructions": "Coarsely grate the potatoes and squeeze them dry in a clean towel. Toss with flour and press into two thin patties in half the oil. Cook over medium heat until golden and the potato is tender, about 7–9 minutes per side. In a second skillet, soften sliced onion and shredded cabbage in the remaining oil. Add the garlic and beef, breaking the meat up and cooking to 71°C. Stir in mustard with a little water. Serve each rösti with half the beef and cabbage."
+    },
+    {
+      "id": "pantry-smoky-black-bean-spaghetti",
+      "name": "Smoky Black Bean and Tomato Spaghetti",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "pasta",
+        "smoky"
+      ],
+      "ingredients": {
+        "Black beans canned": 320,
+        "Whole wheat spaghetti (dry)": 135,
+        "Crushed canned tomatoes": 390,
+        "Red bell pepper": 160,
+        "Onion": 100,
+        "Parsley fresh": 16,
+        "Jarred minced garlic": 10,
+        "Smoked paprika": 4,
+        "Cooking oil": 15
+      },
+      "instructions": "Cook the spaghetti and reserve a little pasta water. Dice the onion and pepper and soften them in oil. Stir in garlic, paprika, tomatoes and the drained beans. Simmer for about 12 minutes. Mash a few spoonfuls of beans into the sauce and loosen it with pasta water if needed. Toss with the spaghetti, divide in two and finish with chopped parsley."
+    },
+    {
+      "id": "pantry-haddock-charred-pepper-barley",
+      "name": "Seared Haddock with Charred Pepper Sauce and Barley",
+      "minutes": 50,
+      "tags": [
+        "seafood",
+        "skillet",
+        "roasted pepper"
+      ],
+      "ingredients": {
+        "Haddock fillets (raw)": 230,
+        "Red bell pepper": 260,
+        "Pearled barley (dry)": 120,
+        "Green beans": 250,
+        "Plain yogurt": 105,
+        "Lemon": 32,
+        "Ground cumin": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 17
+      },
+      "instructions": "Start the barley according to the package. Broil the halved, seeded peppers skin-side up until blistered. Let them cool just enough to handle, peel away the loose skin and blend the flesh with yogurt, cumin, garlic and half the lemon juice. Steam the green beans. Pat the haddock dry and pan-sear it in oil, turning once and cooking to 70°C at the thickest point. Divide the barley, beans and fish between two plates and add pepper sauce and lemon."
+    },
+    {
+      "id": "pantry-eggplant-red-lentil-moussaka",
+      "name": "Eggplant and Red Lentil Moussaka",
+      "minutes": 65,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "lentils"
+      ],
+      "ingredients": {
+        "Red lentils (dry)": 150,
+        "Eggplant": 460,
+        "Crushed canned tomatoes": 410,
+        "Onion": 125,
+        "Plain yogurt": 200,
+        "Eggs": 100,
+        "Dried oregano": 3,
+        "Jarred minced garlic": 10,
+        "Cooking oil": 20
+      },
+      "instructions": "Heat the oven to 220°C. Slice the eggplant, brush with half the oil and roast 20 minutes, turning once. Rinse the lentils and simmer separately until tender. Soften diced onion and garlic in the remaining oil, add tomatoes and oregano, then stir in the drained lentils and let the sauce thicken. Layer eggplant and lentil sauce in a small baking dish. Whisk the yogurt with the eggs and pour it over the top. Bake at 200°C until the top is browned and reaches 74°C, about 20 minutes. Let stand briefly and cut into two servings."
+    },
+    {
+      "id": "pantry-walnut-rye-trout",
+      "name": "Walnut and Rye-Crusted Trout with Green Beans",
+      "minutes": 50,
+      "tags": [
+        "seafood",
+        "oven roasted",
+        "nutty"
+      ],
+      "ingredients": {
+        "Rainbow trout fillets (raw)": 230,
+        "Bread, rye": 70,
+        "Walnuts, unsalted": 35,
+        "Potatoes": 370,
+        "Green beans": 260,
+        "Lemon": 36,
+        "Yellow mustard": 13,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Boil small potatoes until just tender, drain and flatten gently on a sheet pan. Toss the green beans and potatoes with most of the oil and start roasting. Toast and crumble the rye bread, then mix with finely chopped walnuts and the remaining oil. Brush trout with mustard, press on the crumbs and set it on the tray after the vegetables have roasted for about 12 minutes. Roast until the fish reaches 70°C and the potatoes have crisp edges. Divide everything between two plates and finish with lemon."
+    },
+    {
+      "id": "pantry-cheddar-cauliflower-pepper-galette",
+      "name": "Roasted Cauliflower, Red Pepper and Cheddar Galette",
+      "minutes": 60,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "dairy"
+      ],
+      "ingredients": {
+        "Marble cheddar": 100,
+        "Cauliflower": 360,
+        "Red bell pepper": 200,
+        "Whole wheat flour": 145,
+        "Plain yogurt": 110,
+        "Onion": 100,
+        "Baking powder": 4,
+        "Smoked paprika": 3,
+        "Cooking oil": 20
+      },
+      "instructions": "Heat the oven to 220°C. Cut the cauliflower, pepper and onion into small pieces. Toss with half the oil and paprika and roast 18–20 minutes, until the vegetables lose some moisture. Mix flour and baking powder, then stir in yogurt and the remaining oil. Add a teaspoon of water at a time only if needed to bring the dough together. Roll out a rough 28 cm circle on parchment. Scatter most of the cheddar in the centre, add the vegetables and fold the bare edge over the filling. Add the remaining cheddar and bake at 200°C for 20–25 minutes until the base is firm. Rest briefly and cut into two portions."
+    },
+    {
+      "id": "pantry-lemon-chicken-egg-rice-soup",
+      "name": "Lemon Chicken and Egg Rice Soup",
+      "minutes": 45,
+      "tags": [
+        "poultry",
+        "soup",
+        "bright"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 220,
+        "Eggs": 150,
+        "Rice dry": 115,
+        "Carrots": 145,
+        "Onion": 115,
+        "Lemon": 52,
+        "Parsley fresh": 18,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 12
+      },
+      "instructions": "Dice the onion, carrots and chicken. Soften the vegetables in the oil with garlic, then add chicken, rice and about 950 mL water. Simmer until the rice is tender and the chicken reaches 74°C. Whisk eggs with lemon juice. Ladle a little hot broth into the egg mixture slowly while whisking, then stir it into the soup. Heat gently, stirring, to 74°C without a rolling boil. Divide into two bowls and finish with chopped parsley."
+    },
+    {
+      "id": "pantry-chickpea-stuffed-portobello",
+      "name": "Chickpea-Stuffed Portobellos with Spinach",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "oven roasted",
+        "chickpeas"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 310,
+        "Portobello mushroom caps": 340,
+        "Tomatoes fresh": 190,
+        "Whole wheat bread": 100,
+        "Spinach": 180,
+        "Plain yogurt": 140,
+        "Parsley fresh": 16,
+        "Jarred minced garlic": 9,
+        "Cooking oil": 19
+      },
+      "instructions": "Heat the oven to 220°C. Remove stems from four large mushroom caps, brush the caps with half the oil and roast them gill-side down for 10 minutes. Crumble the bread. Mash half the drained chickpeas, then mix in the rest of the chickpeas, diced tomatoes, bread crumbs, garlic, parsley and most of the remaining oil. Turn over the caps, drain away released liquid, fill with the chickpea mixture and roast until browned and hot throughout. Wilt the spinach in the remaining oil. Serve two caps per person with spinach and yogurt."
+    },
+    {
+      "id": "pantry-broiled-beef-red-pepper-pita-flatbreads",
+      "name": "Broiled Beef and Red Pepper Flatbreads",
+      "minutes": 35,
+      "tags": [
+        "beef",
+        "broiled",
+        "flatbread"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 220,
+        "Whole wheat pita": 150,
+        "Red bell pepper": 180,
+        "Crushed canned tomatoes": 185,
+        "Onion": 110,
+        "Plain yogurt": 125,
+        "Parsley fresh": 18,
+        "Ground cumin": 4,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 13
+      },
+      "instructions": "Finely dice the onion and pepper and soften them in the oil. Stir in garlic and cumin, crumble in the beef and cook it to 71°C. Add tomatoes and simmer uncovered until thick enough to spoon onto the bread. Spread over the pitas and broil briefly until the edges crisp. Top with plain yogurt and chopped parsley and divide the flatbreads between two plates."
+    },
+    {
+      "id": "pantry-white-bean-zucchini-panzanella",
+      "name": "Warm White Bean and Zucchini Panzanella",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "bread salad",
+        "bright"
+      ],
+      "ingredients": {
+        "White beans canned drained": 340,
+        "Zucchini": 330,
+        "Tomatoes fresh": 250,
+        "Whole wheat bread": 145,
+        "Onion": 105,
+        "Parsley fresh": 20,
+        "Lemon": 40,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 22
+      },
+      "instructions": "Tear the bread into small pieces, toss with half the oil and toast in a hot skillet until crisp. Cut zucchini into strips and thinly slice the onion. Brown both in the remaining oil. Add garlic and drained white beans and warm through. Dice the tomatoes and chop the parsley. Toss the warm vegetables and beans with tomatoes, bread, parsley and lemon juice. Let stand for a few minutes so the bread takes up some juices, then split into two bowls."
+    },
+    {
+      "id": "pantry-herb-turkey-meatloaf-sweet-potato-mash",
+      "name": "Herb Turkey Meatloaf with Sweet Potato Mash",
+      "minutes": 60,
+      "tags": [
+        "poultry",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Sweet potato": 410,
+        "Green beans": 260,
+        "Whole wheat bread": 63,
+        "Eggs": 50,
+        "Onion": 110,
+        "Milk 2% fortified": 95,
+        "Dried thyme": 2,
+        "Yellow mustard": 12,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 200°C. Crumble the bread and soak it in half the milk. Mix the soaked crumbs with turkey, beaten egg, finely diced onion, thyme, mustard and garlic. Shape a small loaf on an oiled tray and bake until the centre reaches 74°C, about 30–40 minutes. Meanwhile boil peeled sweet potato chunks until tender, drain and mash with the remaining milk and oil. Steam the beans. Rest the loaf briefly, then divide it, the mash and beans between two plates."
+    },
+    {
+      "id": "pantry-pickled-carrot-tofu-sandwiches",
+      "name": "Bánh Mì-Style Tofu Sandwiches with Pickled Carrots",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "sandwich",
+        "bright"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 340,
+        "Whole wheat bread": 170,
+        "Carrots": 185,
+        "Cucumber": 190,
+        "Plain yogurt": 100,
+        "Apple cider vinegar": 24,
+        "Green onions": 36,
+        "Soy sauce": 18,
+        "Ginger": 12,
+        "Cooking oil": 16
+      },
+      "instructions": "Peel the carrots and shave into ribbons. Toss with the vinegar and let stand for 15 minutes, tossing occasionally. Pat the tofu dry and cut into broad slices. Pan-fry the tofu in oil until browned, then add grated ginger and soy sauce and turn the slices to coat. Toast the bread. Spread it with yogurt and layer on the tofu, thinly sliced cucumber, pickled carrots and green onions. Build two sandwiches and serve any extra vegetables alongside."
+    },
+    {
+      "id": "pantry-pulled-pork-pepper-cheddar-pasta-bake",
+      "name": "Pulled Pork, Roasted Pepper and Cheddar Pasta Bake",
+      "minutes": 180,
+      "tags": [
+        "pork",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Boneless pork shoulder (raw)": 220,
+        "Pasta dry": 135,
+        "Red bell pepper": 240,
+        "Crushed canned tomatoes": 320,
+        "Marble cheddar": 55,
+        "Onion": 105,
+        "Smoked paprika": 4,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 12
+      },
+      "instructions": "Heat the oven to 160°C. Cut the pork into chunks and brown them in half the oil in a small ovenproof pot. Add diced onion, garlic, paprika, tomatoes and 100 mL water. Cover and braise until the pork shreds easily, about 2 to 2½ hours. Shred it into the sauce. Boil the pasta until slightly firm. Raise the oven to 220°C, slice the pepper and roast with the remaining oil until soft and browned. Fold the pasta and peppers into the pork sauce, cover with grated cheddar and bake until bubbling and the centre reaches 74°C. Divide into two servings."
+    },
+    {
+      "id": "pantry-zucchini-boats-lentil-bulgur",
+      "name": "Red Lentil and Bulgur Stuffed Zucchini Boats",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "lentils"
+      ],
+      "ingredients": {
+        "Red lentils (dry)": 105,
+        "Bulgur (dry)": 80,
+        "Zucchini": 520,
+        "Crushed canned tomatoes": 310,
+        "Marble cheddar": 60,
+        "Onion": 120,
+        "Dried oregano": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 210°C. Simmer the rinsed lentils and bulgur separately according to their packages and drain. Halve the zucchini lengthwise and scoop out most of the middle. Brush the boats with half the oil and bake for 12 minutes. Chop the scooped flesh. Soften diced onion and garlic in the remaining oil, then add zucchini flesh, tomatoes and oregano and simmer until thick. Stir in the lentils and bulgur. Mound the filling in the boats, top with grated cheddar and bake until hot throughout. Divide the boats and any remaining filling between two plates."
+    },
+    {
+      "id": "pantry-beef-kofta-roasted-carrot-potato",
+      "name": "Beef Kofta with Roasted Carrots and Potatoes",
+      "minutes": 45,
+      "tags": [
+        "beef",
+        "oven roasted",
+        "spiced"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 230,
+        "Potatoes": 390,
+        "Carrots": 280,
+        "Onion": 95,
+        "Plain yogurt": 130,
+        "Parsley fresh": 20,
+        "Lemon": 36,
+        "Ground cumin": 4,
+        "Smoked paprika": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 17
+      },
+      "instructions": "Heat the oven to 220°C. Cut the potatoes and carrots into small wedges, toss with most of the oil and half the paprika, and roast about 30 minutes, turning once. Finely grate the onion and squeeze out excess liquid. Mix with the beef, cumin, remaining paprika, garlic and most of the chopped parsley. Shape four short kofta. Brush with the remaining oil and roast on a separate tray until the centre of each reaches 71°C. Stir lemon juice and the rest of the parsley into the yogurt. Serve two kofta per person with half the vegetables and yogurt sauce."
+    },
+    {
+      "id": "pantry-cheddar-cauliflower-pea-rice-bake",
+      "name": "Cheddar, Cauliflower and Pea Brown Rice Bake",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "dairy"
+      ],
+      "ingredients": {
+        "Marble cheddar": 110,
+        "Cauliflower": 380,
+        "Frozen peas": 250,
+        "Brown rice (dry)": 115,
+        "Milk 2% fortified": 250,
+        "Whole wheat flour": 18,
+        "Onion": 105,
+        "Yellow mustard": 10,
+        "Cooking oil": 15
+      },
+      "instructions": "Cook the brown rice according to the package. Heat the oven to 220°C. Toss cauliflower florets with half the oil and roast until lightly browned. Soften diced onion in the remaining oil, whisk in flour and gradually whisk in the milk. Simmer briefly to thicken. Off the heat, stir in the mustard and most of the grated cheddar. Combine the rice, cauliflower, peas and sauce in a small baking dish. Top with remaining cheddar and bake until bubbling, about 12 minutes. Divide the bake in two."
+    },
+    {
+      "id": "pantry-sirloin-mushroom-mustard-rye-toast",
+      "name": "Sirloin and Mushroom Mustard Toasts",
+      "minutes": 30,
+      "tags": [
+        "beef",
+        "sandwich",
+        "skillet"
+      ],
+      "ingredients": {
+        "Top sirloin steak, lean (raw)": 230,
+        "Bread, rye": 155,
+        "Mushrooms fresh": 230,
+        "Onion": 130,
+        "Plain yogurt": 135,
+        "Spinach": 140,
+        "Yellow mustard": 17,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 16
+      },
+      "instructions": "Pat the steak dry and sear it in half the oil, turning until the thickest part reaches 71°C. Rest it on a clean board. Slice mushrooms and onion and brown them in the remaining oil. Stir in garlic, then wilt the spinach. Remove the pan from the heat and stir mustard into the yogurt. Toast the rye bread and slice the steak thinly. Divide the cooked vegetables and steak over the toast and spoon the mustard yogurt over each portion."
+    },
+    {
+      "id": "pantry-eggs-creamy-white-beans-spinach",
+      "name": "Eggs on Creamy White Beans and Spinach",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "White beans canned drained": 315,
+        "Spinach": 210,
+        "Bread, rye": 140,
+        "Plain yogurt": 130,
+        "Onion": 105,
+        "Parsley fresh": 18,
+        "Lemon": 35,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 13
+      },
+      "instructions": "Boil the eggs until the whites and yolks are firm, then cool and peel. Soften diced onion and garlic in oil. Add drained beans and a splash of water, mash a few spoonfuls of beans and simmer until the mixture is creamy. Add the spinach and cook just until wilted. Remove from the heat and stir in yogurt, lemon juice and chopped parsley. Divide the beans between two plates and top with halved eggs. Serve rye toast alongside."
+    },
+    {
+      "id": "pantry-salmon-pea-lemon-spaghetti",
+      "name": "Lemon Salmon and Pea Spaghetti",
+      "minutes": 30,
+      "tags": [
+        "seafood",
+        "pasta",
+        "quick"
+      ],
+      "ingredients": {
+        "Canned pink salmon, drained (boneless skinless)": 205,
+        "Whole wheat spaghetti (dry)": 150,
+        "Frozen peas": 230,
+        "Plain yogurt": 150,
+        "Milk 2% fortified": 100,
+        "Lemon": 40,
+        "Onion": 100,
+        "Parsley fresh": 18,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 13
+      },
+      "instructions": "Cook the spaghetti, adding peas for the last two minutes. Save some pasta water before draining. Soften finely diced onion and garlic in the oil, then stir in the milk and flaked drained salmon and heat through. Remove the pan from the heat and stir in yogurt and lemon juice. Toss with the pasta and peas, adding a splash of pasta water if needed. Divide into two bowls and scatter over chopped parsley."
+    },
+    {
+      "id": "pantry-chickpea-cheddar-colcannon",
+      "name": "Crispy Chickpeas over Cheddar Colcannon",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "oven roasted",
+        "potatoes"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 320,
+        "Potatoes": 455,
+        "Cabbage": 290,
+        "Marble cheddar": 65,
+        "Milk 2% fortified": 130,
+        "Green onions": 45,
+        "Smoked paprika": 4,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C. Dry the drained chickpeas, toss them with half the oil and smoked paprika, and roast until crisp at the edges. Boil peeled potato chunks until tender. Finely shred the cabbage and cook it with sliced scallions in the remaining oil until soft. Drain the potatoes and mash with warmed milk and most of the grated cheddar. Fold in the cabbage and scallions. Divide between two bowls and finish with the crisp chickpeas and remaining cheddar."
+    },
+    {
+      "id": "pantry-cod-sweet-potato-peanut-lime-slaw",
+      "name": "Roasted Cod and Sweet Potatoes with Peanut-Lime Slaw",
+      "minutes": 40,
+      "tags": [
+        "seafood",
+        "sheet pan",
+        "lime"
+      ],
+      "ingredients": {
+        "Atlantic cod fillets (raw)": 225,
+        "Sweet potato": 420,
+        "Cabbage": 240,
+        "Carrots": 160,
+        "Peanut butter": 42,
+        "Lime": 35,
+        "Soy sauce": 16,
+        "Ginger": 11,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Toss sweet potato wedges with most of the oil and roast for 18 minutes. Brush the cod with the remaining oil, place it beside the wedges and roast until it reaches 70°C in the thickest part and the wedges are tender. Shred cabbage and carrot. Whisk peanut butter, lime juice, soy sauce, grated ginger and enough warm water to make a thin dressing. Toss with the vegetables. Divide cod, sweet potatoes and slaw between two plates."
+    },
+    {
+      "id": "pantry-kidney-bean-roasted-beet-bulgur-salad",
+      "name": "Kidney Bean and Roasted Beet Bulgur Salad",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "grain salad",
+        "smoky"
+      ],
+      "ingredients": {
+        "Kidney beans canned drained": 320,
+        "Beets": 330,
+        "Bulgur (dry)": 110,
+        "Cucumber": 220,
+        "Plain yogurt": 145,
+        "Lemon": 35,
+        "Parsley fresh": 20,
+        "Smoked paprika": 3,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C. Peel and dice the beets, toss with the oil and paprika, and roast until tender, about 30 minutes. Cook the bulgur according to the package. Dice the cucumber and chop the parsley. Toss the warm bulgur with drained beans, cucumber, beets and parsley. Whisk lemon juice into the yogurt. Divide the salad into two bowls and spoon the dressing over both."
+    },
+    {
+      "id": "pantry-lemon-mustard-chicken-beet-lentil-salad",
+      "name": "Lemon-Mustard Chicken, Beet and Lentil Salad",
+      "minutes": 50,
+      "tags": [
+        "poultry",
+        "warm salad",
+        "bright"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 220,
+        "Lentils cooked": 310,
+        "Beets": 340,
+        "Spinach": 180,
+        "Onion": 105,
+        "Yellow mustard": 18,
+        "Lemon": 38,
+        "Parsley fresh": 17,
+        "Cooking oil": 20
+      },
+      "instructions": "Heat the oven to 220°C. Peel and dice the beets, slice the onion and toss both with half the oil. Roast until tender and lightly browned. Sear pieces of chicken in the remaining oil and cook through to 74°C. Warm the drained lentils in the pan after the chicken is cooked, then stir in spinach just until wilted. Whisk lemon juice and mustard with a spoonful of warm water. Combine the vegetables and lentils, then divide into two bowls with chicken, dressing and chopped parsley."
+    },
+    {
+      "id": "pantry-spinach-corn-cheddar-bread-pudding",
+      "name": "Savory Spinach, Corn and Cheddar Bread Pudding",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "dairy"
+      ],
+      "ingredients": {
+        "Whole wheat bread": 185,
+        "Eggs": 150,
+        "Marble cheddar": 85,
+        "Milk 2% fortified": 265,
+        "Spinach": 190,
+        "Frozen corn kernels": 230,
+        "Onion": 100,
+        "Smoked paprika": 3,
+        "Cooking oil": 13
+      },
+      "instructions": "Heat the oven to 190°C. Soften diced onion in the oil. Add corn and spinach and cook until the spinach wilts and excess liquid evaporates. Tear the bread into cubes. Whisk eggs, milk and paprika and add the bread and vegetables. Rest for 10 minutes. Stir in most of the grated cheddar, spoon into a small baking dish and sprinkle on the remaining cheese. Bake until the top is browned and the centre reaches 74°C. Rest briefly and cut into two portions."
+    },
+    {
+      "id": "pantry-turkey-spinach-gozleme",
+      "name": "Turkey and Spinach Gözleme-Style Flatbreads",
+      "minutes": 50,
+      "tags": [
+        "poultry",
+        "skillet",
+        "flatbread"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Whole wheat flour": 155,
+        "Spinach": 220,
+        "Onion": 105,
+        "Plain yogurt": 160,
+        "Cucumber": 190,
+        "Jarred minced garlic": 8,
+        "Ground cumin": 4,
+        "Cooking oil": 18
+      },
+      "instructions": "Mix the flour with half the yogurt and enough water to make a soft dough. Knead briefly, divide into two and cover while you make the filling. Soften diced onion and garlic in half the oil. Add cumin and the turkey, breaking it up and cooking to 74°C. Wilt the spinach, squeeze it dry and stir it into the turkey. Roll the dough out thinly, put half the filling on one side of each piece and fold the dough over, pressing the edges closed. Cook on both sides in the remaining oil until golden and cooked through. Serve sliced cucumber and the remaining yogurt alongside, one flatbread per person."
+    },
+    {
+      "id": "pantry-broccoli-cheddar-souffle",
+      "name": "Broccoli and Cheddar Soufflé with Tomato Toast",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "dairy"
+      ],
+      "ingredients": {
+        "Marble cheddar": 95,
+        "Eggs": 200,
+        "Broccoli": 300,
+        "Milk 2% fortified": 215,
+        "Whole wheat flour": 27,
+        "Whole wheat bread": 130,
+        "Tomatoes fresh": 180,
+        "Yellow mustard": 10,
+        "Cooking oil": 14
+      },
+      "instructions": "Heat the oven to 190°C. Steam the broccoli until just tender, drain and chop very finely. Oil a small high-sided baking dish. Heat the remaining oil in a saucepan, whisk in flour and add milk gradually. Cook until thick, then remove from the heat and stir in mustard, grated cheddar and broccoli. Separate the eggs and whisk the yolks into the warm sauce. In a clean bowl whip the whites to firm peaks and fold them into the sauce. Bake until risen, golden and 74°C in the centre, about 25–30 minutes. Divide immediately and serve with toasted bread and diced tomatoes."
+    },
+    {
+      "id": "pantry-pork-green-bean-spaetzle",
+      "name": "Pork and Green Bean Spätzle Skillet",
+      "minutes": 45,
+      "tags": [
+        "pork",
+        "skillet",
+        "dumplings"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 230,
+        "Whole wheat flour": 140,
+        "Eggs": 100,
+        "Green beans": 330,
+        "Onion": 110,
+        "Milk 2% fortified": 110,
+        "Yellow mustard": 18,
+        "Dried thyme": 2,
+        "Cooking oil": 18
+      },
+      "instructions": "Stir the flour and eggs with 45–60 mL water to make a thick, sticky batter. Let it rest while you bring a wide pot of water to a boil. Press spoonfuls through the large holes of a colander or spätzle maker into gently boiling water. Scoop out the dumplings when they float and are cooked through. Steam the green beans. Cut the pork into strips and brown them in half the oil. Soften diced onion and thyme in the remaining oil, then return the pork and cook it to 71°C. Stir in milk, mustard, dumplings and beans and heat gently. Divide between two plates."
+    },
+    {
+      "id": "pantry-orange-sweet-sour-tofu-brussels-sprouts",
+      "name": "Orange Sweet-and-Sour Tofu and Brussels Sprouts",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "sheet pan",
+        "bright"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 350,
+        "Brussels sprouts": 310,
+        "Red bell pepper": 180,
+        "Brown rice (dry)": 115,
+        "Navel orange": 175,
+        "Apple cider vinegar": 18,
+        "Soy sauce": 16,
+        "Ginger": 12,
+        "Jarred minced garlic": 8,
+        "Whole wheat flour": 17,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 220°C and start the rice according to the package. Halve the sprouts, slice the pepper and cut the dried tofu into cubes. Toss tofu with most of the flour and spread it and the vegetables on a tray with the oil. Roast 22–25 minutes, turning once. Mash the peeled orange and its juice, then whisk with vinegar, soy, grated ginger, garlic and the remaining flour. Bring to a boil in a small pan, stirring until glossy. Toss the roasted tofu and vegetables with the sauce and spoon over two portions of rice."
+    },
+    {
+      "id": "pantry-beef-mushroom-crepes",
+      "name": "Beef and Mushroom Crêpes with Carrot Salad",
+      "minutes": 50,
+      "tags": [
+        "beef",
+        "skillet",
+        "crêpes"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 210,
+        "Mushrooms fresh": 270,
+        "Whole wheat flour": 115,
+        "Eggs": 100,
+        "Milk 2% fortified": 220,
+        "Carrots": 220,
+        "Onion": 105,
+        "Parsley fresh": 22,
+        "Lemon": 35,
+        "Cooking oil": 16
+      },
+      "instructions": "Whisk eggs, flour and milk until smooth and let the batter rest 10 minutes. Thinly slice the mushrooms and dice the onion. Brown both in half the oil, then crumble in the beef and cook to 71°C. Stir most of the parsley into the filling. Shave the carrots and toss with lemon juice and the remaining parsley. Lightly oil a nonstick skillet with the rest of the oil and cook four thin crêpes until lightly browned on both sides and set. Fold the beef and mushrooms into the crêpes. Serve two per person with carrot salad."
+    },
+    {
+      "id": "pantry-green-pea-spinach-shakshuka",
+      "name": "Green Shakshuka with Peas and Spinach",
+      "minutes": 30,
+      "tags": [
+        "vegetarian",
+        "one pan",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 220,
+        "Frozen peas": 335,
+        "Spinach": 220,
+        "Onion": 110,
+        "Whole wheat bread": 150,
+        "Plain yogurt": 130,
+        "Lemon": 34,
+        "Ground cumin": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 14
+      },
+      "instructions": "Soften diced onion in oil, then stir in garlic and cumin. Add peas and 130 mL water and simmer until tender. Mash half the peas with a spoon to thicken the sauce and stir in the spinach until wilted. Make four wells and crack in the eggs. Cover and cook gently until the whites and yolks are set and reach 74°C. Toast the bread and stir lemon juice through the yogurt. Divide the eggs and sauce between two plates and serve with toast and yogurt."
+    },
+    {
+      "id": "pantry-haddock-pea-carrot-mash-fish-pie",
+      "name": "Haddock and Pea Fish Pie with Carrot-Potato Mash",
+      "minutes": 55,
+      "tags": [
+        "seafood",
+        "oven baked",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Haddock fillets (raw)": 230,
+        "Potatoes": 340,
+        "Carrots": 235,
+        "Frozen peas": 190,
+        "Milk 2% fortified": 280,
+        "Marble cheddar": 55,
+        "Whole wheat flour": 20,
+        "Onion": 100,
+        "Yellow mustard": 12,
+        "Cooking oil": 15
+      },
+      "instructions": "Heat the oven to 205°C. Boil peeled potato and carrot chunks until tender, drain and mash with a splash of the measured milk. Soften diced onion in oil, stir in flour and gradually whisk in the rest of the milk. Simmer until thick, then stir in mustard, grated cheddar and peas. Cut the fish into chunks and nestle them in the sauce in a small baking dish. Spread the mash over the top and bake until browned and bubbling, with fish at 70°C in the thickest piece. Divide into two portions."
+    },
+    {
+      "id": "pantry-red-lentil-mushroom-polenta-ragu",
+      "name": "Red Lentil and Mushroom Ragù over Polenta",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "simmered",
+        "lentils"
+      ],
+      "ingredients": {
+        "Red lentils (dry)": 140,
+        "Mushrooms fresh": 280,
+        "Yellow cornmeal (whole grain)": 115,
+        "Crushed canned tomatoes": 355,
+        "Onion": 125,
+        "Milk 2% fortified": 140,
+        "Parsley fresh": 18,
+        "Dried oregano": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 17
+      },
+      "instructions": "Soften finely diced onion in oil and brown the chopped mushrooms. Stir in garlic, oregano, rinsed lentils, tomatoes and 270 mL water. Simmer until the lentils are tender and the sauce is thick, adding a little water if it catches. In another pan bring milk and about 470 mL water to a simmer, whisk in cornmeal gradually and cook gently until smooth and tender. Spoon the ragù over two servings of soft polenta and finish with parsley."
+    },
+    {
+      "id": "pantry-crispy-salmon-stuffed-rice-triangles",
+      "name": "Crispy Salmon-Stuffed Rice Triangles",
+      "minutes": 55,
+      "tags": [
+        "seafood",
+        "skillet",
+        "meal prep"
+      ],
+      "ingredients": {
+        "Canned pink salmon, drained (boneless skinless)": 200,
+        "Medium-grain brown rice (dry)": 140,
+        "Cucumber": 210,
+        "Green onions": 45,
+        "Plain yogurt": 130,
+        "Lemon": 34,
+        "Soy sauce": 14,
+        "Cooking oil": 15
+      },
+      "instructions": "Cook medium-grain brown rice until very tender and let it stand covered for 10 minutes. Mash about a quarter of the still-warm rice and fold it back into the rest. Flake the drained salmon and mix it with most of the sliced scallions and half the soy sauce. Press the warm rice around spoonfuls of filling to form four firm triangles using a piece of parchment. Brush with the remaining soy sauce and lightly pan-fry in oil until crisp on both sides and heated through. Shave cucumber into ribbons, toss with yogurt, lemon juice and remaining scallions and serve with two triangles per person."
+    },
+    {
+      "id": "pantry-white-bean-walnut-burgers",
+      "name": "White Bean and Walnut Burgers with Green Beans",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "skillet",
+        "burger"
+      ],
+      "ingredients": {
+        "White beans canned drained": 340,
+        "Walnuts, unsalted": 42,
+        "Whole wheat burger buns": 130,
+        "Rolled oats": 35,
+        "Eggs": 50,
+        "Tomatoes fresh": 155,
+        "Spinach": 65,
+        "Green beans": 260,
+        "Yellow mustard": 16,
+        "Cooking oil": 17
+      },
+      "instructions": "Pat the drained beans dry and mash most of them. Chop the walnuts finely. Mix walnuts, oats, beaten egg and half the mustard with the beans, then firmly shape two thick patties. Pan-fry in the oil over medium heat until browned on both sides and 74°C at the centre. Steam the green beans. Toast the buns and spread with remaining mustard, then add the patties, spinach and sliced tomatoes. Serve beans alongside."
+    },
+    {
+      "id": "pantry-peppercorn-sirloin-pea-mash-rice",
+      "name": "Peppercorn Sirloin with Pea Mash and Brown Rice",
+      "minutes": 50,
+      "tags": [
+        "beef",
+        "skillet",
+        "peppercorn"
+      ],
+      "ingredients": {
+        "Top sirloin steak, lean (raw)": 230,
+        "Frozen peas": 340,
+        "Brown rice (dry)": 125,
+        "Onion": 110,
+        "Milk 2% fortified": 150,
+        "Whole wheat flour": 12,
+        "Black pepper, ground": 4,
+        "Yellow mustard": 10,
+        "Cooking oil": 17
+      },
+      "instructions": "Cook the brown rice according to the package. Boil the peas until tender, drain and mash them with a little of the measured milk. Pat the steak dry, season it with some black pepper and sear in half the oil, turning until it reaches 71°C in the thickest part. Rest it on a clean board. Soften minced onion in the remaining oil, stir in flour and the rest of the pepper, then gradually add the milk and a splash of water. Simmer until thick and stir in mustard. Slice the steak across the grain and serve two portions with sauce, pea mash and rice."
+    },
+    {
+      "id": "pantry-black-bean-roasted-beet-tacos",
+      "name": "Roasted Beet and Black Bean Tacos with Lime Slaw",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "tacos",
+        "roasted"
+      ],
+      "ingredients": {
+        "Black beans canned": 330,
+        "Beets": 320,
+        "Whole wheat tortilla": 150,
+        "Cabbage": 170,
+        "Carrots": 132,
+        "Plain yogurt": 110,
+        "Lime": 40,
+        "Ground cumin": 3,
+        "Smoked paprika": 3,
+        "Cooking oil": 17
+      },
+      "instructions": "Heat the oven to 220°C. Peel and dice the beets, then toss with oil, cumin and paprika and roast until tender. Warm the drained black beans and mash a few with a little water to hold the filling together. Shred the carrot and cabbage. Stir lime juice into the yogurt and toss half with the vegetables. Warm the tortillas, fill with beans, roasted beets and slaw and top with remaining yogurt. Divide the tacos evenly."
+    },
+    {
+      "id": "pantry-ginger-chicken-butter-lettuce-wraps",
+      "name": "Ginger Chicken Lettuce Cups with Brown Rice",
+      "minutes": 50,
+      "tags": [
+        "poultry",
+        "stir fry",
+        "ginger"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 220,
+        "Butterhead lettuce": 165,
+        "Brown rice (dry)": 125,
+        "Carrots": 215,
+        "Green onions": 45,
+        "Ginger": 16,
+        "Jarred minced garlic": 8,
+        "Soy sauce": 20,
+        "Apple cider vinegar": 14,
+        "Cooking oil": 16
+      },
+      "instructions": "Start the brown rice according to its package. Wash and dry whole lettuce leaves. Finely dice the chicken and carrot, grate the ginger and slice the scallions. Brown the chicken in oil, then add carrot and cook until the chicken reaches 74°C and carrot is crisp-tender. Stir in ginger, garlic, soy sauce and vinegar and cook briefly until the liquid reduces. Remove from the heat and fold in scallions. Spoon into lettuce leaves and serve with two portions of rice."
+    },
+    {
+      "id": "pantry-chickpea-tomato-oat-crumble",
+      "name": "Chickpea and Tomato Savory Oat Crumble",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "oven baked",
+        "chickpeas"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 350,
+        "Crushed canned tomatoes": 410,
+        "Rolled oats": 100,
+        "Marble cheddar": 65,
+        "Spinach": 200,
+        "Onion": 110,
+        "Smoked paprika": 3,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 18
+      },
+      "instructions": "Heat the oven to 205°C. Soften diced onion and garlic in half the oil, then add tomatoes, paprika and drained chickpeas. Simmer uncovered until thick. Put in a small baking dish. Toss oats with grated cheddar and most of the remaining oil, scatter over the filling and bake until browned and bubbling, about 15–20 minutes. Wilt the spinach in the rest of the oil and serve with the crumble in two portions."
+    },
+    {
+      "id": "pantry-swedish-turkey-meatballs-potatoes-peas",
+      "name": "Swedish-Style Turkey Meatballs with Mash and Peas",
+      "minutes": 40,
+      "tags": [
+        "poultry",
+        "turkey",
+        "skillet",
+        "creamy"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 240,
+        "Potatoes": 390,
+        "Frozen peas": 150,
+        "Milk 2% fortified": 210,
+        "Rolled oats": 25,
+        "Onion": 75,
+        "Whole wheat flour": 12,
+        "Cooking oil": 16,
+        "Yellow mustard": 8,
+        "Black pepper, ground": 2,
+        "Dried thyme": 1
+      },
+      "instructions": "Cut the potatoes into chunks and boil until tender, about 16 minutes. Add the peas in a steamer basket over the potatoes for the last 4 minutes. Set the peas aside, drain the potatoes and mash with 60 g of the milk. Finely grate the onion and stir it into the turkey with the oats, 30 g of the milk, thyme and half the pepper. Shape eight small meatballs. Brown in the oil over medium heat, turning, then cover and cook until the centres reach 74°C, about 12 minutes total. Transfer to a plate. Stir the flour into the pan drippings for 1 minute, then gradually whisk in the remaining 120 g milk, mustard and pepper. Simmer until the gravy coats a spoon and turn the meatballs through it. Divide the meatballs, mash and peas between two plates."
+    },
+    {
+      "id": "pantry-sweet-potato-black-bean-cheddar-corn-cakes",
+      "name": "Sweet Potato, Black Bean and Cheddar Corn Cakes",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "beans",
+        "griddle",
+        "cornmeal"
+      ],
+      "ingredients": {
+        "Sweet potato": 250,
+        "Black beans canned": 240,
+        "Yellow cornmeal (whole grain)": 85,
+        "Eggs": 100,
+        "Marble cheddar": 55,
+        "Tomatoes fresh": 220,
+        "Lime": 35,
+        "Green onions": 20,
+        "Cooking oil": 16,
+        "Ground cumin": 2,
+        "Baking powder": 3
+      },
+      "instructions": "Peel and cube the sweet potato, steam it until tender, then mash. Drain the beans thoroughly. Beat the eggs and stir in the cornmeal, baking powder, cumin and sweet potato. Fold in the black beans, grated cheddar and half the sliced green onions. Let the mixture hydrate for 5 minutes. Heat the oil in a nonstick skillet over medium heat, shape four wide cakes, and cook in batches until crisp and 74°C in the centre, about 5 minutes per side. Chop the tomatoes and toss with lime juice and the rest of the green onions. Serve two cakes per person with the tomato salad."
+    },
+    {
+      "id": "pantry-cassoulet-pork-shoulder-white-beans",
+      "name": "Pork Shoulder and White Bean Cassoulet-Style Bake",
+      "minutes": 110,
+      "tags": [
+        "pork",
+        "braise",
+        "white beans"
+      ],
+      "ingredients": {
+        "Boneless pork shoulder (raw)": 240,
+        "White beans canned drained": 300,
+        "Whole wheat bread": 65,
+        "Onion": 120,
+        "Carrots": 160,
+        "Crushed canned tomatoes": 160,
+        "Jarred minced garlic": 9,
+        "Cooking oil": 14,
+        "Dried thyme": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 165°C. Cut the pork into roughly 2.5 cm cubes and brown in 10 g of the oil in a small ovenproof pot. Add diced onion and carrots and soften for 5 minutes. Stir in the garlic, crushed tomatoes, thyme, pepper and 180 mL water. Bring to a simmer, cover and braise in the oven until the pork is fork-tender, about 75–85 minutes. Tear the bread into fine crumbs and toss with the remaining 4 g oil. Fold the drained beans into the pork and simmer uncovered on the stove until the broth thickens, 5–8 minutes. Top with crumbs and broil until golden, 1–3 minutes. Divide between two bowls."
+    },
+    {
+      "id": "pantry-tofu-katsu-cabbage-rice",
+      "name": "Crispy Tofu Katsu with Cabbage and Rice",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "tofu",
+        "oven",
+        "crunchy"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 320,
+        "Whole wheat bread": 80,
+        "Whole wheat flour": 25,
+        "Eggs": 50,
+        "Rice dry": 105,
+        "Cabbage": 230,
+        "Crushed canned tomatoes": 100,
+        "Soy sauce": 18,
+        "Yellow mustard": 10,
+        "Apple cider vinegar": 12,
+        "Cooking oil": 16
+      },
+      "instructions": "Heat the oven to 220°C and start the rice according to its package. Toast and finely crumble the bread. Press the tofu dry and cut it into four thick slabs. Dip each in the flour, then beaten egg, then the crumbs. Use the oil to brush both sides. Bake on a lined tray for 22–26 minutes, turning halfway, until golden. Simmer the tomatoes with soy sauce, mustard and half the vinegar until thick enough to drizzle, about 6 minutes. Shred the cabbage, toss with the rest of the vinegar and serve with the rice and sliced tofu. Spoon the sauce over the tofu just before eating."
+    },
+    {
+      "id": "pantry-beef-red-pepper-enchiladas",
+      "name": "Beef and Red Pepper Enchiladas",
+      "minutes": 45,
+      "tags": [
+        "beef",
+        "bake",
+        "tomato"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 230,
+        "Whole wheat tortilla": 160,
+        "Red bell pepper": 180,
+        "Crushed canned tomatoes": 320,
+        "Onion": 95,
+        "Marble cheddar": 60,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 12,
+        "Ground cumin": 3,
+        "Smoked paprika": 3,
+        "Dried oregano": 2,
+        "Lime": 35
+      },
+      "instructions": "Heat the oven to 200°C. Soften diced onion in the oil. Set aside half the onion for the sauce. Add the beef and diced pepper to the pan with half the cumin, paprika and garlic. Break up the beef and cook to 71°C. Simmer the reserved onion with the tomatoes, oregano and remaining garlic, cumin and paprika for 8 minutes. Spread a thin layer of sauce in a small baking dish. Divide the filling among four warmed tortillas, roll them, and set them seam-side down. Add the remaining sauce and grated cheddar. Bake for about 18 minutes until bubbling and 74°C in the centre. Squeeze the lime over and serve two rolls each."
+    },
+    {
+      "id": "pantry-soy-scallion-steamed-eggs-green-beans",
+      "name": "Steamed Soy-Scallion Eggs with Green Beans and Rice",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "eggs",
+        "steam",
+        "soy"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "Brown rice (dry)": 110,
+        "Green beans": 260,
+        "Green onions": 25,
+        "Soy sauce": 20,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 12,
+        "Ginger": 8
+      },
+      "instructions": "Start the brown rice according to its package. Whisk the eggs gently with 240 mL lukewarm water and 6 g soy sauce. Strain into two shallow heatproof bowls, cover each with a small heatproof plate and set them over gently simmering water in a steamer. Cover and steam for 14–20 minutes until set and 74°C in the centre. Trim and stir-fry the green beans in the oil for 4 minutes, then add the garlic, grated ginger and a splash of water. Cover for 3 minutes until crisp-tender. Divide the rice and beans between two servings. Spoon the remaining soy over the custards and scatter with sliced green onions."
+    },
+    {
+      "id": "pantry-broiled-trout-tomato-corn-succotash",
+      "name": "Broiled Trout with Tomato-Corn Succotash and Rye Toast",
+      "minutes": 30,
+      "tags": [
+        "seafood",
+        "fish",
+        "broil",
+        "corn"
+      ],
+      "ingredients": {
+        "Rainbow trout fillets (raw)": 240,
+        "Frozen corn kernels": 210,
+        "Green beans": 170,
+        "Tomatoes fresh": 180,
+        "Onion": 65,
+        "Bread, rye": 90,
+        "Lemon": 45,
+        "Jarred minced garlic": 7,
+        "Cooking oil": 16,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the broiler and put a rack about 15 cm below it. Dice the onion, tomato and green beans. Sauté the onion and beans in 10 g oil for 5 minutes, then stir in the corn and garlic for 4 minutes. Add the tomato and simmer until the vegetables are tender and the juices thicken slightly. Pat the trout dry, brush with the remaining oil and season with pepper. Broil skin-side up on a metal tray until the thickest part reaches 70°C, about 6–9 minutes. Toast the rye and squeeze the lemon over the fish and vegetables. Split the trout and succotash between two plates with the toast."
+    },
+    {
+      "id": "pantry-lemon-red-lentil-spinach-kofta-rice",
+      "name": "Lemon Red Lentil and Spinach Kofta with Cumin Rice",
+      "minutes": 55,
+      "tags": [
+        "vegetarian",
+        "lentils",
+        "bake",
+        "cumin"
+      ],
+      "ingredients": {
+        "Red lentils (dry)": 155,
+        "Spinach": 100,
+        "Rolled oats": 45,
+        "Eggs": 50,
+        "Rice dry": 85,
+        "Plain yogurt": 100,
+        "Lemon": 50,
+        "Jarred minced garlic": 8,
+        "Ground cumin": 4,
+        "Smoked paprika": 2,
+        "Cooking oil": 15
+      },
+      "instructions": "Simmer the rinsed lentils in plenty of water until tender, about 15 minutes. Drain very well and let the steam escape. Cook the rice with half the cumin according to its package. Heat the oven to 220°C. Wilt the spinach in a covered pan with a splash of water, squeeze it dry and chop. Mash the lentils and stir in the spinach, oats, beaten egg, garlic, paprika and remaining cumin. Rest for 8 minutes. Shape eight small ovals, brush with oil, and bake on a lined tray for 20–24 minutes, turning once, until browned and 74°C in the centre. Stir lemon zest and juice into the yogurt and serve with the kofta and rice."
+    },
+    {
+      "id": "pantry-crispy-cod-sandwich-lemon-slaw",
+      "name": "Crispy Cod Sandwiches with Lemon Slaw",
+      "minutes": 35,
+      "tags": [
+        "seafood",
+        "fish",
+        "pan-fry",
+        "sandwich"
+      ],
+      "ingredients": {
+        "Atlantic cod fillets (raw)": 240,
+        "Whole wheat burger buns": 150,
+        "Whole wheat bread": 65,
+        "Whole wheat flour": 20,
+        "Eggs": 50,
+        "Cabbage": 200,
+        "Carrots": 85,
+        "Plain yogurt": 75,
+        "Lemon": 45,
+        "Yellow mustard": 12,
+        "Cooking oil": 17,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Shred the cabbage and carrot. Toss with the yogurt, lemon juice, half the mustard and pepper. Toast the bread and crush it to crumbs. Cut the cod into two bun-sized pieces and pat dry. Coat with flour, beaten egg and the crumbs. Cook in the oil over medium heat, about 4–6 minutes per side, until golden and 70°C at the thickest point. Split and toast the buns, spread with the remaining mustard, then add the fish and some slaw. Serve any remaining slaw alongside."
+    },
+    {
+      "id": "pantry-white-bean-zucchini-cheddar-fritters",
+      "name": "White Bean, Zucchini and Cheddar Fritters",
+      "minutes": 40,
+      "tags": [
+        "vegetarian",
+        "beans",
+        "griddle",
+        "cheddar"
+      ],
+      "ingredients": {
+        "White beans canned drained": 320,
+        "Zucchini": 250,
+        "Marble cheddar": 60,
+        "Eggs": 100,
+        "Whole wheat flour": 50,
+        "Tomatoes fresh": 170,
+        "Cucumber": 140,
+        "Lemon": 40,
+        "Jarred minced garlic": 7,
+        "Cooking oil": 18,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Grate the zucchini, squeeze it firmly in a clean towel, and pat the beans dry. Mash most of the beans, leaving some whole, then mix with the zucchini, grated cheddar, eggs, flour, garlic and pepper. Use 14 g oil in a skillet over medium heat. Drop six flattened portions into the pan in batches and cook until browned and 74°C in the centre, about 5 minutes per side. Dice the tomato and cucumber and dress with lemon juice and the remaining 4 g oil. Divide the fritters and salad between two plates."
+    },
+    {
+      "id": "pantry-turkey-oat-dumplings-carrot-cabbage-broth",
+      "name": "Turkey and Oat Dumplings in Carrot and Cabbage Broth",
+      "minutes": 50,
+      "tags": [
+        "poultry",
+        "turkey",
+        "poach",
+        "soup"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 220,
+        "Rolled oats": 65,
+        "Eggs": 50,
+        "Cabbage": 220,
+        "Carrots": 200,
+        "Potatoes": 260,
+        "Onion": 100,
+        "Cooking oil": 10,
+        "Jarred minced garlic": 8,
+        "Soy sauce": 13,
+        "Dried thyme": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Dice the onion, carrots and potatoes and shred the cabbage. Sauté the onion and carrots in the oil for 5 minutes. Stir in the garlic for 30 seconds. Add the potatoes, cabbage, soy sauce, thyme, pepper and 800 mL water, and simmer for 12 minutes. Mix the ground turkey with the oats and beaten egg. Shape ten small dumplings with damp hands and lower them into the gently simmering broth. Simmer until the potatoes are tender and the centre of the largest dumpling reaches 74°C, about 12–15 minutes. Give each bowl five dumplings and half the vegetables and broth."
+    },
+    {
+      "id": "pantry-smoky-kidney-bean-eggplant-bulgur",
+      "name": "Smoky Kidney Bean and Eggplant Stew with Bulgur",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "beans",
+        "stew",
+        "smoky"
+      ],
+      "ingredients": {
+        "Kidney beans canned drained": 340,
+        "Eggplant": 350,
+        "Crushed canned tomatoes": 310,
+        "Bulgur (dry)": 115,
+        "Onion": 100,
+        "Cooking oil": 19,
+        "Jarred minced garlic": 8,
+        "Smoked paprika": 4,
+        "Ground cumin": 2,
+        "Dried oregano": 2,
+        "Lemon": 45
+      },
+      "instructions": "Heat the oven to 220°C. Cut the eggplant into 2 cm cubes, toss with 12 g oil and roast on a lined tray until browned and soft, about 23 minutes. Cook the bulgur according to its package. Soften chopped onion in the remaining 7 g oil. Stir in the garlic, paprika, cumin and oregano for 30 seconds. Add the tomatoes, drained kidney beans and 80 mL water and simmer uncovered for 12 minutes. Fold in the roasted eggplant and cook for 3 minutes more. Squeeze over the lemon and serve over the bulgur."
+    },
+    {
+      "id": "pantry-chicken-red-pepper-spinach-pita-pizza",
+      "name": "Chicken, Red Pepper and Spinach Pita Pizzas",
+      "minutes": 35,
+      "tags": [
+        "poultry",
+        "chicken",
+        "bake",
+        "pizza"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 220,
+        "Whole wheat pita": 150,
+        "Crushed canned tomatoes": 150,
+        "Red bell pepper": 140,
+        "Spinach": 85,
+        "Marble cheddar": 70,
+        "Cooking oil": 12,
+        "Jarred minced garlic": 8,
+        "Dried oregano": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Cut boneless chicken into small pieces, slice the pepper, and cook both with the oil and black pepper until the chicken reaches 74°C. Add the spinach to wilt, then tip off any pooled liquid. Meanwhile simmer the tomatoes, garlic and oregano for 5–7 minutes to thicken. Put two pitas on a tray, spread with sauce and top with the chicken, vegetables and grated cheddar. Bake for 8–10 minutes until the cheese bubbles and the bases crisp. Cut into wedges and serve one pita per person."
+    },
+    {
+      "id": "pantry-glamorgan-cheddar-scallion-sausages",
+      "name": "Glamorgan-Style Cheddar and Scallion Sausages",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "cheddar",
+        "pan-fry",
+        "croquettes"
+      ],
+      "ingredients": {
+        "Marble cheddar": 115,
+        "Whole wheat bread": 140,
+        "Eggs": 100,
+        "Green onions": 45,
+        "Potatoes": 340,
+        "Frozen peas": 180,
+        "Yellow mustard": 18,
+        "Cooking oil": 18,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Toast and finely crumble the bread. Set 50 g crumbs aside. Mix the remaining 90 g with grated cheddar, finely sliced green onions, 10 g mustard and pepper. Beat the eggs, stir 70 g into the mixture and reserve the rest for coating. Shape six short cylinders and chill for 10 minutes while boiling the potatoes. Steam the peas over the potatoes for the last 4 minutes. Dip the cylinders in reserved egg and crumbs, then turn them in oil in a skillet over medium heat until golden all round and 74°C in the centre, about 10–12 minutes. Serve three each with the boiled potatoes, peas and the remaining mustard."
+    },
+    {
+      "id": "pantry-cumin-pork-black-bean-corn-salsa",
+      "name": "Cumin Pork Tenderloin with Warm Black Bean and Corn Salsa",
+      "minutes": 35,
+      "tags": [
+        "pork",
+        "skillet",
+        "cumin"
+      ],
+      "ingredients": {
+        "Pork tenderloin, trimmed (raw)": 240,
+        "Black beans canned": 170,
+        "Frozen corn kernels": 140,
+        "Red bell pepper": 140,
+        "Bulgur (dry)": 95,
+        "Lime": 45,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 16,
+        "Ground cumin": 3,
+        "Smoked paprika": 2,
+        "Green onions": 22
+      },
+      "instructions": "Cook the bulgur according to its package. Cut the tenderloin into 2.5 cm medallions and rub with half the cumin, half the paprika and 8 g oil. Sear in a skillet over medium-high heat, then turn and cook until the centre of each medallion reaches 71°C. Transfer to a plate, rest for 3 minutes and slice. Heat the remaining oil in the same pan and cook diced pepper and corn for 4 minutes. Add drained black beans, garlic and the remaining spices and stir until hot. Toss with sliced scallions, lime juice and a little lime zest. Divide the pork, salsa and bulgur between two plates."
+    },
+    {
+      "id": "pantry-spinach-cheddar-potato-gnocchi",
+      "name": "Skillet Potato Gnocchi with Spinach and Cheddar",
+      "minutes": 60,
+      "tags": [
+        "vegetarian",
+        "gnocchi",
+        "cheddar"
+      ],
+      "ingredients": {
+        "Potatoes": 440,
+        "Marble cheddar": 80,
+        "Whole wheat flour": 118,
+        "Spinach": 115,
+        "Eggs": 50,
+        "Milk 2% fortified": 185,
+        "Cooking oil": 14,
+        "Jarred minced garlic": 6,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Steam peeled potato chunks until tender, about 18 minutes. Mash until smooth, spread on a plate, and let dry and cool for 5 minutes. Reserve 8 g flour for the sauce and 10 g for the board. Gently mix the mash with the beaten egg and remaining 100 g flour. Roll into thumb-thick ropes on the floured board, cut into bite-sized pieces and press lightly with a fork. Boil in batches until they float, then allow 1 minute more and scoop onto a plate. Sear the gnocchi in 8 g oil and set aside. Heat the remaining 6 g oil, cook the garlic for 30 seconds, and stir in the reserved flour followed by the milk. Simmer until thickened, wilt the spinach in the sauce and stir in the grated cheddar and pepper off the heat. Fold in the gnocchi and divide in two."
+    },
+    {
+      "id": "pantry-soy-glazed-turkey-scallion-skewers",
+      "name": "Soy-Glazed Turkey and Scallion Skewers",
+      "minutes": 40,
+      "tags": [
+        "poultry",
+        "broil",
+        "ginger"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 245,
+        "Rice dry": 110,
+        "Cucumber": 245,
+        "Green onions": 42,
+        "Rolled oats": 24,
+        "Soy sauce": 21,
+        "Cooking oil": 14,
+        "Apple cider vinegar": 13,
+        "Ginger": 13,
+        "Jarred minced garlic": 8,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Start the rice according to its package and heat the broiler. Toss thin cucumber slices with the vinegar, a quarter of the sliced scallions and 4 g soy sauce. Mix the turkey with the oats, half the scallions, half the grated ginger, pepper and 5 g soy sauce. Shape into four slim logs around short metal skewers, or shape the logs directly on a lightly oiled metal tray. Use the oil to coat the tray and the logs. Combine the remaining soy sauce, ginger and garlic with 25 mL water in a small pan and reduce until slightly thickened. Broil the skewers about 15 cm from the element, turning once, until 74°C in the centre, about 10–14 minutes. Brush with glaze and serve two skewers each with rice, cucumber and the rest of the scallions."
+    },
+    {
+      "id": "pantry-chickpea-cheddar-stuffed-onions",
+      "name": "Chickpea and Cheddar Stuffed Onions",
+      "minutes": 65,
+      "tags": [
+        "vegetarian",
+        "stuffed bake",
+        "chickpeas"
+      ],
+      "ingredients": {
+        "Chickpeas canned drained": 270,
+        "Onion": 400,
+        "Marble cheddar": 68,
+        "Bulgur (dry)": 85,
+        "Spinach": 170,
+        "Crushed canned tomatoes": 130,
+        "Cooking oil": 18,
+        "Jarred minced garlic": 8,
+        "Dried thyme": 2,
+        "Lemon": 42
+      },
+      "instructions": "Heat the oven to 210°C. Use four small onions. Peel them and trim the tops, leaving the root ends intact. Simmer whole for 14–18 minutes, then drain and let them cool enough to handle. Scoop out the softened centres with a small spoon, leaving two outer layers and the bottom intact. Chop the scooped-out onion. Cook the bulgur according to its package. Mix drained chickpeas, half the bulgur, chopped onion, tomatoes, half the garlic and the thyme. Set the cups upright in a snug baking dish, fill and top with grated cheddar. Drizzle with 10 g oil and bake until the onions are tender and the cheese is golden, 20–25 minutes. Sauté the spinach in the remaining oil and garlic, then squeeze over the lemon. Serve two stuffed onions each with the spinach and remaining bulgur, and spoon any extra filling over the bulgur."
+    },
+    {
+      "id": "pantry-beef-beet-patties-mustard-potatoes",
+      "name": "Beef and Beet Patties with Mustard Potatoes",
+      "minutes": 45,
+      "tags": [
+        "beef",
+        "pan-fry",
+        "mustard"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 225,
+        "Beets": 140,
+        "Potatoes": 365,
+        "Green beans": 210,
+        "Onion": 55,
+        "Rolled oats": 25,
+        "Yellow mustard": 22,
+        "Cooking oil": 17,
+        "Apple cider vinegar": 14,
+        "Black pepper, ground": 2
+      },
+      "instructions": "Peel and grate the beet and squeeze out excess liquid. Grate the onion, then mix it with the beef, beet, oats, pepper and 8 g mustard. Form four flat patties. Cut the potatoes into bite-sized chunks and boil until tender. Steam the green beans in a basket over the potatoes for the last 5 minutes. Pan-fry the patties in 11 g oil over medium heat until the centre of each one reaches 71°C, about 5–7 minutes per side. Whisk the remaining oil and mustard with the vinegar and toss with the drained potatoes. Divide the patties, mustard potatoes and beans between two plates."
+    },
+    {
+      "id": "pantry-cheddar-spinach-stuffed-french-toast",
+      "name": "Cheddar and Spinach Stuffed French Toast",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "french toast",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 100,
+        "Whole wheat bread": 170,
+        "Marble cheddar": 85,
+        "Spinach": 120,
+        "Tomatoes fresh": 280,
+        "Milk 2% fortified": 55,
+        "Cooking oil": 17,
+        "Jarred minced garlic": 6,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Cut the tomatoes into wedges, toss with 7 g oil and a little pepper, then roast for 18 minutes. Wilt the spinach with the garlic in a covered pan over medium heat with a small splash of water, then press out excess liquid. Sandwich the spinach and grated cheddar between four slices of bread to make two sandwiches. Whisk the eggs, milk and remaining pepper in a shallow dish. Dip the sandwiches on both sides and let them soak up the mixture. Cook in the remaining 10 g oil over medium-low heat, covering between turns, until deep golden and 74°C in the centre, about 5–6 minutes per side. Slice and serve with the roast tomatoes."
+    },
+    {
+      "id": "pantry-haddock-parchment-zucchini-peppers",
+      "name": "Parchment-Baked Haddock with Zucchini and Lemon Bulgur",
+      "minutes": 35,
+      "tags": [
+        "seafood",
+        "parchment",
+        "lemon"
+      ],
+      "ingredients": {
+        "Haddock fillets (raw)": 250,
+        "Zucchini": 215,
+        "Bulgur (dry)": 110,
+        "Red bell pepper": 140,
+        "Lemon": 65,
+        "Jarred minced garlic": 8,
+        "Cooking oil": 17,
+        "Parsley fresh": 14,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 200°C. Cook the bulgur according to its package. Cut the zucchini into thin half-moons and slice the red pepper. On two large parchment squares, mound the vegetables and lay a fillet on each pile. Mix 12 g of oil with the garlic, pepper and half the lemon zest and juice. Spoon it over the fish. Fold the parchment into packets and crimp the edges closed. Bake on a tray for 14–19 minutes until the thickest part of the haddock reaches 70°C. Dress the bulgur with the remaining oil, lemon and chopped parsley. Carefully open the packets away from your face and serve with the bulgur."
+    },
+    {
+      "id": "pantry-lentil-cabbage-strudel-mustard-yogurt",
+      "name": "Lentil and Cabbage Strudel with Mustard Yogurt",
+      "minutes": 65,
+      "tags": [
+        "vegetarian",
+        "strudel",
+        "lentils"
+      ],
+      "ingredients": {
+        "Lentils cooked": 275,
+        "Cabbage": 210,
+        "Whole wheat flour": 120,
+        "Carrots": 135,
+        "Plain yogurt": 110,
+        "Onion": 85,
+        "Cooking oil": 25,
+        "Yellow mustard": 19,
+        "Apple cider vinegar": 10,
+        "Dried thyme": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Reserve 5 g flour for rolling. Knead the remaining flour with 65 mL warm water and 7 g oil for 5 minutes. Cover and rest for 25 minutes. Finely slice the cabbage and onion and grate the carrot. Sauté in 10 g oil until softened and fairly dry, about 10 minutes. Add the drained lentils, thyme, pepper, vinegar and 9 g mustard. Cook 3 minutes more and leave to cool briefly. Heat the oven to 200°C. Roll the dough as thinly as possible on a floured towel. Lay the filling in a strip along one long edge, fold in the short edges and roll it up. Lay seam-side down on a lined tray, brush with 8 g oil and bake until crisp, about 23–27 minutes. Stir the remaining mustard into the yogurt. Rest the strudel 5 minutes, then cut it in half and serve with the yogurt."
+    },
+    {
+      "id": "pantry-salmon-scallion-quiche-potato-crust",
+      "name": "Salmon and Scallion Quiche with a Potato Crust",
+      "minutes": 65,
+      "tags": [
+        "seafood",
+        "quiche",
+        "potato crust"
+      ],
+      "ingredients": {
+        "Atlantic salmon fillets (raw)": 185,
+        "Potatoes": 330,
+        "Eggs": 150,
+        "Milk 2% fortified": 110,
+        "Green onions": 35,
+        "Marble cheddar": 42,
+        "Cucumber": 195,
+        "Lemon": 40,
+        "Cooking oil": 13,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Slice the potatoes very thinly. Toss with 7 g oil and press in overlapping layers into an 18 cm ovenproof pie dish brushed with 2 g oil, keeping a few overlapping slices higher up the rim. Bake for 18–22 minutes until the potatoes soften and the edges start to colour. Reduce the oven to 180°C. Remove the salmon skin and bones if present and dice the flesh. Scatter it over the crust with sliced scallions and grated cheddar. Whisk the eggs, milk and pepper and pour over. Bake until the centre sets and reaches 74°C, about 25–32 minutes, then rest for 5 minutes. Dress sliced cucumber with the lemon juice and remaining oil. Cut the quiche in half or into four wedges and divide between two plates with the cucumber."
+    },
+    {
+      "id": "pantry-black-bean-lime-tortilla-soup",
+      "name": "Black Bean and Lime Tortilla Soup",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "soup",
+        "lime"
+      ],
+      "ingredients": {
+        "Black beans canned": 320,
+        "Whole wheat tortilla": 100,
+        "Crushed canned tomatoes": 330,
+        "Frozen corn kernels": 115,
+        "Red bell pepper": 115,
+        "Plain yogurt": 90,
+        "Onion": 95,
+        "Lime": 45,
+        "Cooking oil": 17,
+        "Jarred minced garlic": 8,
+        "Ground cumin": 3,
+        "Smoked paprika": 3
+      },
+      "instructions": "Heat the oven to 205°C. Slice the tortillas into thin strips, toss with 7 g oil, and bake in a single layer until crisp, 7–10 minutes. Dice the onion and red pepper and sauté in the remaining oil for 6 minutes. Add the garlic, cumin and paprika and cook briefly, then stir in the tomatoes, drained black beans, corn and 330 mL water. Simmer for 15 minutes. Crush a few beans against the pot to thicken the broth. Squeeze the lime into the soup and ladle into two bowls. Add a spoonful of yogurt and half the crisp strips to each bowl just before serving."
+    },
+    {
+      "id": "pantry-sirloin-warm-beet-walnut-barley",
+      "name": "Sirloin with Warm Beet and Walnut Barley Salad",
+      "minutes": 55,
+      "tags": [
+        "beef",
+        "warm salad",
+        "barley"
+      ],
+      "ingredients": {
+        "Top sirloin steak, lean (raw)": 235,
+        "Pearled barley (dry)": 105,
+        "Beets": 230,
+        "Butterhead lettuce": 110,
+        "Walnuts, unsalted": 28,
+        "Cooking oil": 18,
+        "Yellow mustard": 13,
+        "Apple cider vinegar": 16,
+        "Dried thyme": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Peel and dice the beets, coat with 8 g oil and roast until tender, 28–35 minutes. Simmer the barley according to its package, drain well and keep warm. Toast the walnuts in a dry skillet and roughly chop. Rub the sirloin with 5 g oil, thyme and pepper. Sear in a hot skillet, turning until the centre reaches at least 63°C. Rest for 5 minutes before slicing across the grain. Whisk the remaining oil with the mustard and vinegar. Toss the barley, roasted beets, walnuts and dressing and serve on separated butterhead leaves with the sliced steak."
+    },
+    {
+      "id": "pantry-crispy-black-pepper-tofu-scallion-corn",
+      "name": "Crispy Black Pepper Tofu with Scallion Corn",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "pan-fry",
+        "peppercorn"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 330,
+        "Frozen corn kernels": 215,
+        "Rice dry": 105,
+        "Green onions": 42,
+        "Whole wheat flour": 30,
+        "Cooking oil": 21,
+        "Jarred minced garlic": 8,
+        "Soy sauce": 17,
+        "Black pepper, ground": 3,
+        "Lime": 38
+      },
+      "instructions": "Start the rice according to its package. Press the tofu dry and cut into bite-sized cubes. Toss with flour and two-thirds of the pepper. Heat 15 g oil in a wide skillet over medium-high heat and turn the cubes until browned on several sides, about 10 minutes. Add the garlic and half the sliced scallions for the last minute, then toss with half the soy sauce and transfer to two plates. Sauté the corn in the remaining oil for 5 minutes. Add the remaining scallions, soy sauce and pepper, and cook for 1 minute. Squeeze the lime over the tofu and corn and serve with rice."
+    },
+    {
+      "id": "pantry-chicken-mushroom-pot-pie-biscuits",
+      "name": "Chicken and Mushroom Pot Pie with a Biscuit Lid",
+      "minutes": 60,
+      "tags": [
+        "poultry",
+        "pot pie",
+        "biscuits"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 225,
+        "Mushrooms fresh": 175,
+        "Whole wheat flour": 125,
+        "Milk 2% fortified": 335,
+        "Frozen peas": 100,
+        "Carrots": 125,
+        "Onion": 90,
+        "Cooking oil": 33,
+        "Baking powder": 5,
+        "Jarred minced garlic": 8,
+        "Yellow mustard": 10,
+        "Dried thyme": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 205°C. Dice the chicken and vegetables. Sear the chicken in 12 g oil in a deep skillet until it reaches 74°C and transfer to a clean plate. Sauté sliced mushrooms, diced carrots and onions in the same pan for 8 minutes. Stir in the garlic, thyme, pepper and 20 g flour for 1 minute. Gradually whisk in 255 g milk, then simmer until thickened. Add the chicken, peas and mustard and divide between two small ovenproof dishes. Stir the remaining 105 g flour with the baking powder, then mix in the remaining 80 g milk and 21 g oil to make soft dough. Spoon two mounds over each dish. Bake on a tray for 18–23 minutes until the biscuits are browned and the filling reaches 74°C."
+    },
+    {
+      "id": "pantry-mushroom-cheddar-filled-yorkshire-puddings",
+      "name": "Mushroom and Cheddar Filled Yorkshire Puddings",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "oven puff",
+        "cheddar"
+      ],
+      "ingredients": {
+        "Mushrooms fresh": 295,
+        "Marble cheddar": 75,
+        "Eggs": 100,
+        "Whole wheat flour": 95,
+        "Milk 2% fortified": 155,
+        "Frozen peas": 200,
+        "Onion": 110,
+        "Cooking oil": 23,
+        "Yellow mustard": 10,
+        "Jarred minced garlic": 6,
+        "Dried thyme": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Whisk the eggs, milk and 82 g flour until smooth. Let stand for 15 minutes while heating the oven to 220°C. Divide 13 g oil among four standard metal muffin wells and heat the tin in the oven for 5 minutes. Carefully divide the batter among the hot wells. Bake for 20–25 minutes until tall, deep golden and set, keeping the oven door closed for the first 20 minutes. Meanwhile brown sliced onion and mushrooms in the remaining 10 g oil. Add garlic and thyme, then stir in the remaining 13 g flour for 1 minute. Add 150 mL water, the mustard and pepper, and simmer to a thick gravy. Steam the peas until hot. Fill each pudding with mushrooms and gravy, top with grated cheddar and return briefly to the oven to melt. Serve two puddings per person with the peas."
+    },
+    {
+      "id": "pantry-crispy-polenta-turkey-zucchini",
+      "name": "Crispy Polenta Squares with Turkey and Zucchini",
+      "minutes": 65,
+      "tags": [
+        "poultry",
+        "polenta",
+        "oregano"
+      ],
+      "ingredients": {
+        "Lean ground turkey (raw)": 230,
+        "Yellow cornmeal (whole grain)": 105,
+        "Zucchini": 235,
+        "Red bell pepper": 135,
+        "Crushed canned tomatoes": 180,
+        "Onion": 85,
+        "Marble cheddar": 40,
+        "Cooking oil": 20,
+        "Jarred minced garlic": 8,
+        "Dried oregano": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Whisk the cornmeal into 440 mL simmering water and cook over low heat, stirring often, until very thick, about 20 minutes. Stir in the grated cheddar. Spread about 2 cm thick in a lined dish and refrigerate for 20–25 minutes until firm. Meanwhile soften diced onion and pepper in 10 g oil. Add the turkey and break it up. Stir in sliced zucchini, garlic, oregano, pepper and tomatoes, then simmer until the turkey reaches 74°C and the sauce is thick enough to spoon, about 12 minutes. Cut the set polenta into four squares and sear both faces in the remaining oil. Serve two squares each with half the turkey and vegetables."
+    },
+    {
+      "id": "pantry-white-bean-cheddar-stuffed-biscuits",
+      "name": "Cheddar and White Bean Stuffed Biscuits",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "biscuits",
+        "white beans"
+      ],
+      "ingredients": {
+        "White beans canned drained": 260,
+        "Whole wheat flour": 155,
+        "Marble cheddar": 72,
+        "Plain yogurt": 145,
+        "Tomatoes fresh": 245,
+        "Cucumber": 165,
+        "Cooking oil": 23,
+        "Baking powder": 6,
+        "Yellow mustard": 12,
+        "Lemon": 40,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 210°C and line a tray. Mash drained beans coarsely with the mustard, pepper and grated cheddar. Mix the flour and baking powder. Stir the yogurt with 16 g oil and fold it into the flour to make a soft dough. Divide into eight pieces and pat into rounds with damp hands. Put the filling onto four rounds, add the other rounds and pinch the edges closed. Bake until golden and cooked through, about 22–26 minutes. Dice the tomatoes and cucumber and toss with lemon juice and the remaining 7 g oil. Divide the biscuits and salad between two plates."
+    },
+    {
+      "id": "pantry-ginger-pulled-pork-carrot-noodles",
+      "name": "Ginger Pulled Pork and Carrot Noodles",
+      "minutes": 110,
+      "tags": [
+        "pork",
+        "braise",
+        "ginger"
+      ],
+      "ingredients": {
+        "Boneless pork shoulder (raw)": 260,
+        "Whole wheat spaghetti (dry)": 145,
+        "Carrots": 185,
+        "Cabbage": 185,
+        "Green onions": 28,
+        "Soy sauce": 24,
+        "Apple cider vinegar": 17,
+        "Cooking oil": 16,
+        "Ginger": 13,
+        "Jarred minced garlic": 8,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Cut the shoulder into 3 cm pieces. Brown in a small lidded pot with 6 g oil. Add the ginger, garlic, pepper, half the soy sauce and 200 mL water. Cover and simmer gently until the pork pulls apart easily, 75–90 minutes. Shred the pork and boil down the braising liquid until it lightly coats a spoon. Cook the spaghetti and reserve a splash of cooking water. Stir-fry matchstick carrots and finely sliced cabbage in the remaining oil until crisp-tender. Add the spaghetti, pork, reduced broth, vinegar and remaining soy. Toss over high heat, loosening with cooking water as needed. Divide between two bowls and top with sliced scallions."
+    },
+    {
+      "id": "pantry-peanut-baked-tofu-carrot-cucumber-bulgur",
+      "name": "Peanut-Baked Tofu with Roasted Carrots and Cucumber Bulgur",
+      "minutes": 45,
+      "tags": [
+        "vegetarian",
+        "oven",
+        "peanut"
+      ],
+      "ingredients": {
+        "Firm tofu calcium-set": 340,
+        "Carrots": 285,
+        "Bulgur (dry)": 100,
+        "Cucumber": 175,
+        "Whole wheat bread": 62,
+        "Peanut butter": 42,
+        "Lime": 47,
+        "Soy sauce": 12,
+        "Apple cider vinegar": 9,
+        "Cooking oil": 16,
+        "Ground cumin": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Cut carrots into batons, toss with 9 g oil and cumin, and roast for 25–30 minutes. Toast and crumble the bread. Stir the peanut butter, soy sauce, vinegar and pepper with a small splash of warm water to make a coating. Press the tofu dry, cut into slabs and coat in the peanut mixture and crumbs. Arrange on a lined tray and brush with the remaining oil. Bake for 20–25 minutes, turning once. Cook the bulgur and let it cool briefly. Toss with chopped cucumber, lime zest and juice, then divide between two plates with the tofu and carrots."
+    },
+    {
+      "id": "pantry-paprika-beef-barley-stuffed-tomatoes",
+      "name": "Paprika Beef and Barley Stuffed Tomatoes",
+      "minutes": 60,
+      "tags": [
+        "beef",
+        "stuffed bake",
+        "paprika"
+      ],
+      "ingredients": {
+        "Lean ground beef (raw)": 225,
+        "Tomatoes fresh": 490,
+        "Pearled barley (dry)": 95,
+        "Zucchini": 155,
+        "Onion": 80,
+        "Cooking oil": 16,
+        "Jarred minced garlic": 8,
+        "Smoked paprika": 3,
+        "Dried oregano": 2,
+        "Parsley fresh": 13,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Start the barley according to its package. Heat the oven to 200°C. Cut the tops off four large tomatoes and scoop the flesh and juices into a bowl. Dice the onion and zucchini and soften in 12 g oil. Add the beef, garlic, paprika, oregano and pepper and break up the beef until it reaches 71°C. Chop the tomato centres and simmer them with the beef uncovered until the mixture is moist but no longer runny. Stir in the drained barley and parsley. Set the tomato shells in a small baking dish, fill them, and put any extra filling around them. Drizzle with the remaining oil and bake 18–22 minutes, until the shells are tender and the centre of the filling reaches 74°C. Serve two stuffed tomatoes each."
+    },
+    {
+      "id": "pantry-egg-potato-hash-nests-tomato-salsa",
+      "name": "Egg and Potato Hash Nests with Tomato Salsa",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "hash nests",
+        "eggs"
+      ],
+      "ingredients": {
+        "Eggs": 200,
+        "Potatoes": 455,
+        "Marble cheddar": 70,
+        "Tomatoes fresh": 270,
+        "Green onions": 35,
+        "Plain yogurt": 90,
+        "Lime": 45,
+        "Cooking oil": 18,
+        "Whole wheat flour": 14,
+        "Ground cumin": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Grate the potatoes and squeeze them very dry in a clean towel. Toss with the flour, grated cheddar, half the sliced scallions, pepper and 12 g oil. Brush four large muffin wells with the remaining oil. Press the potato mixture onto the base and sides of each well. Bake for about 22 minutes until golden. Crack one egg into each nest, reduce the oven to 190°C, and bake until the whites and yolks are set and reach 74°C, about 10–15 minutes. While they bake, dice the tomato and toss with lime juice, cumin and remaining scallions. Loosen each nest with a thin knife and serve two per person with salsa and yogurt."
+    },
+    {
+      "id": "pantry-seared-cod-braised-cabbage-potato-mash",
+      "name": "Seared Cod with Tangy Braised Cabbage and Potato Mash",
+      "minutes": 45,
+      "tags": [
+        "seafood",
+        "sear",
+        "cabbage"
+      ],
+      "ingredients": {
+        "Atlantic cod fillets (raw)": 245,
+        "Potatoes": 400,
+        "Cabbage": 300,
+        "Onion": 100,
+        "Milk 2% fortified": 115,
+        "Cooking oil": 18,
+        "Apple cider vinegar": 18,
+        "Yellow mustard": 11,
+        "Jarred minced garlic": 7,
+        "Black pepper, ground": 1,
+        "Dried thyme": 2
+      },
+      "instructions": "Cut the potatoes into chunks and boil until tender. Drain and mash with warmed milk and half the pepper. Slice the onion and cabbage and sauté in 10 g oil for 7 minutes. Add the garlic, thyme, vinegar, mustard and 100 mL water. Cover and simmer for about 12 minutes, then uncover and let the liquid reduce until it coats the cabbage. Pat the fillets dry and season with remaining pepper. Sear in the remaining 8 g oil, turning once, until the centre reaches 70°C. Divide the cod, cabbage and mash between two plates."
+    },
+    {
+      "id": "pantry-red-lentil-roast-pepper-lasagna",
+      "name": "Red Lentil and Roasted Red Pepper Lasagna",
+      "minutes": 75,
+      "tags": [
+        "vegetarian",
+        "lasagna",
+        "lentils"
+      ],
+      "ingredients": {
+        "Red lentils (dry)": 110,
+        "Pasta dry": 130,
+        "Red bell pepper": 245,
+        "Crushed canned tomatoes": 330,
+        "Milk 2% fortified": 220,
+        "Marble cheddar": 68,
+        "Onion": 80,
+        "Whole wheat flour": 15,
+        "Cooking oil": 17,
+        "Jarred minced garlic": 9,
+        "Dried oregano": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 225°C. Cut the peppers into strips, toss with 8 g oil and roast until soft and lightly charred, about 18 minutes. Dice the onion and soften it in 4 g oil, then stir in half the garlic, the tomatoes, rinsed lentils, oregano and 230 mL water. Simmer until the lentils are tender and the sauce is thick, about 22 minutes. Chop in the roast peppers. Boil regular dry lasagna sheets until just pliable, then drain. Heat the remaining oil and garlic in a small pan, stir in the flour and then whisk in the milk. Simmer until thickened. Stir in half the cheese and the pepper. Layer lentil sauce, sheets and cheese sauce in a small baking dish, then top with the remaining cheddar. Bake at 195°C for 22–26 minutes until bubbling. Rest 5 minutes and cut into two portions."
+    },
+    {
+      "id": "pantry-seared-salmon-warm-green-bean-potato-salad",
+      "name": "Seared Salmon with Warm Green Bean and Potato Salad",
+      "minutes": 35,
+      "tags": [
+        "seafood",
+        "warm salad",
+        "mustard"
+      ],
+      "ingredients": {
+        "Atlantic salmon fillets (raw)": 235,
+        "Potatoes": 385,
+        "Green beans": 245,
+        "Green onions": 28,
+        "Yellow mustard": 17,
+        "Apple cider vinegar": 15,
+        "Lemon": 42,
+        "Cooking oil": 19,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Cut the potatoes into bite-sized pieces and boil until tender, about 16 minutes. Steam the beans over the potatoes for the last 5 minutes. Whisk 10 g oil with the mustard, vinegar, half the lemon juice and sliced scallions, then toss with the warm potatoes and beans. Pat the salmon dry and season with pepper. Heat the remaining oil in a skillet over medium-high heat. Cook skin-side down first, then turn and finish until the thickest part reaches 70°C. Split the warm salad between two plates, set salmon on top and squeeze over the rest of the lemon."
+    },
+    {
+      "id": "pantry-peanut-kidney-bean-cabbage-noodles",
+      "name": "Peanut Noodles with Kidney Beans, Cabbage and Carrots",
+      "minutes": 35,
+      "tags": [
+        "vegetarian",
+        "stir-fry",
+        "peanut"
+      ],
+      "ingredients": {
+        "Kidney beans canned drained": 320,
+        "Whole wheat spaghetti (dry)": 140,
+        "Cabbage": 230,
+        "Carrots": 145,
+        "Peanut butter": 42,
+        "Soy sauce": 20,
+        "Green onions": 30,
+        "Lime": 45,
+        "Cooking oil": 14,
+        "Ginger": 10,
+        "Jarred minced garlic": 7
+      },
+      "instructions": "Cook the spaghetti, saving 100 mL of its water. Whisk the peanut butter, soy sauce, lime juice and 55 mL of the reserved water until smooth. Shred the cabbage and cut the carrots into matchsticks. Stir-fry both in the oil for 5 minutes, then add the grated ginger, garlic and drained kidney beans. Cook until the beans are heated through. Add the spaghetti, the peanut sauce and most of the sliced scallions. Toss until coated, adding a little more water if needed. Split into two bowls and scatter the remaining scallions on top."
+    },
+    {
+      "id": "pantry-sirloin-broccoli-orange-soy-pan-sauce",
+      "name": "Sirloin with Broccoli and Orange-Soy Pan Sauce",
+      "minutes": 35,
+      "tags": [
+        "beef",
+        "skillet",
+        "orange"
+      ],
+      "ingredients": {
+        "Top sirloin steak, lean (raw)": 235,
+        "Broccoli": 330,
+        "Rice dry": 115,
+        "Navel orange": 160,
+        "Soy sauce": 21,
+        "Cooking oil": 19,
+        "Ginger": 10,
+        "Jarred minced garlic": 8,
+        "Whole wheat flour": 7,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Start the rice according to its package. Cut the broccoli into florets and cut the peeled stem into slices. Sear in 9 g oil over medium-high heat until charred in spots. Add a splash of water, cover and cook for 2 minutes, then remove to a bowl. Pat the steak dry, season with pepper and sear in the remaining oil, turning until the centre reaches at least 63°C. Rest 5 minutes. Squeeze the peeled orange through a sieve and whisk its juice and soft pulp with soy sauce, flour and 40 mL water. Stir the garlic and grated ginger into the pan for 30 seconds, then add the orange mixture and simmer until glossy. Slice the steak across the grain and serve it beside the rice and broccoli with the sauce."
+    },
+    {
+      "id": "pantry-eggplant-tomato-cheddar-stacks-parsley-bulgur",
+      "name": "Eggplant, Tomato and Cheddar Stacks with Parsley Bulgur",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "roast",
+        "cheddar"
+      ],
+      "ingredients": {
+        "Eggplant": 410,
+        "Tomatoes fresh": 335,
+        "Marble cheddar": 110,
+        "Bulgur (dry)": 120,
+        "Parsley fresh": 22,
+        "Lemon": 52,
+        "Cooking oil": 23,
+        "Jarred minced garlic": 8,
+        "Dried oregano": 2,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Cut eight thick rounds from the eggplant. Brush with 17 g oil mixed with oregano and pepper, then roast on a lined tray for 18–22 minutes, turning once. Cut four thick tomato slices and chop any tomato trimmings. Build four stacks, each with an eggplant round, tomato slice, a little garlic, a second eggplant round and grated cheddar. Roast another 10–12 minutes until tender and browned. Cook the bulgur, then dress with chopped parsley, the tomato trimmings, lemon juice and remaining oil. Divide among two plates with two stacks each."
+    },
+    {
+      "id": "pantry-chicken-schnitzel-beet-cabbage-slaw",
+      "name": "Chicken Schnitzel with Beet and Cabbage Slaw",
+      "minutes": 45,
+      "tags": [
+        "poultry",
+        "pan-fry",
+        "breadcrumb"
+      ],
+      "ingredients": {
+        "Chicken meat raw edible": 240,
+        "Whole wheat bread": 65,
+        "Whole wheat flour": 22,
+        "Eggs": 50,
+        "Beets": 150,
+        "Cabbage": 195,
+        "Potatoes": 325,
+        "Lemon": 55,
+        "Cooking oil": 22,
+        "Yellow mustard": 12,
+        "Apple cider vinegar": 12,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Boil the potatoes until tender, about 16 minutes. Thinly shred the cabbage and grate the peeled beet. Toss with mustard, vinegar and 5 g oil. Toast and finely crumble the bread. Cut two similar pieces of boneless chicken breast and pound gently to about 1 cm thick. Coat in the flour mixed with pepper, then beaten egg, then crumbs. Shallow-fry in the remaining oil over medium heat until crisp and the centre of both pieces reaches 74°C, turning once. Serve one schnitzel each with the potatoes, beet slaw and lemon wedges."
+    },
+    {
+      "id": "pantry-smorrebrod-roast-beet-skyr-white-beans",
+      "name": "Smørrebrød-Style Roast Beet and Skyr Rye Toasts",
+      "minutes": 50,
+      "tags": [
+        "vegetarian",
+        "open sandwich",
+        "skyr"
+      ],
+      "ingredients": {
+        "Skyr plain 0%": 225,
+        "Bread, rye": 155,
+        "Beets": 290,
+        "White beans canned drained": 235,
+        "Cucumber": 190,
+        "Parsley fresh": 20,
+        "Lemon": 50,
+        "Cooking oil": 16,
+        "Yellow mustard": 12,
+        "Black pepper, ground": 1
+      },
+      "instructions": "Heat the oven to 220°C. Peel the beets and slice thinly. Toss with 9 g oil and roast on a lined tray, turning once, until tender, 24–30 minutes. Toss the drained white beans with chopped cucumber, most of the parsley, the remaining oil, mustard, half the lemon juice and pepper. Stir the remaining lemon juice and some zest into the skyr. Toast the rye, spread with the skyr and layer the beet slices on top. Scatter over the remaining parsley and serve two toasts each with the bean and cucumber salad."
+    }
+  ]
+}

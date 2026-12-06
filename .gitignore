@@ -1,0 +1,6 @@
+/var/
+/public/recipes.js
+.env
+.env.*
+__pycache__/
+.DS_Store
